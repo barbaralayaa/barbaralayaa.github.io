@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Tienda - Thera</title>
+    <link rel='icon' href='images/logo.svg' type='image/x-icon'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' href='css/main.css'>
+    <script src='js/main.js' defer></script>
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Thera ">
+    <meta name="description" content="Helados de yogurt griego artesanales.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://metatags.io/">
+    <meta property="og:title" content="Thera ">
+    <meta property="og:description" content="Helados de yogurt griego artesanales.">
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://metatags.io/">
+    <meta property="twitter:title" content="Thera ">
+    <meta property="twitter:description" content="Helados de yogurt griego artesanales.">
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- Meta Tags Generated with https://metatags.io -->
+</head>
+
+<!-- Descripción: Este archivo HTML contiene la página de tienda del sitio web.
+Estructura general:
+- Encabezado
+- Barra de navegación
+- Anuncio promocional
+- Contenedor principal con productos
+- Sección de newsletter
+- Pie de página -->
+
+<body>
+<!-- Sección de Menu Hamburguesa y Menu Desktop
+    Descripción: Esta sección contiene el menú de navegación del sitio web, que incluye un menú hamburguesa para dispositivos móviles y un menú de escritorio para pantallas más grandes. --> 
+    <header class="header">
+            <!-- Sección de Menu Hamburguesa y Menu Desktop, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <nav class="header__nav">
+            <!-- Sección de Menu Hamburguesa -->
+            <input type="checkbox" id="menu-toggle" class="header__menu-checkbox">
+            <label for="menu-toggle" class="header__menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Sección de Menu Desktop, cuenta con inicio, tienda y registro, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="index.html" title="Inicio" class="header__nav--link">INICIO</a></li>
+                <li class="header__nav--item"><a href="tienda.html" title="Tienda" class="header__nav--link active">TIENDA</a></li>
+                <li class="header__nav--item"><a href="registrate.html" title="Regístrate" class="header__nav--link">REGÍSTRATE</a></li>
+            </ul>
+
+            <!-- Sección de Logo, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <a href="index.html" title="Thera" class="header__nav--logo">
+                <picture>
+                    <source srcset="images/logo-blanco.webp" type="image/webp">
+                    <source srcset="images/logo-blanco.png" type="image/png">
+                    <img src="images/logo-blanco.png" alt="Logo Thera" title="Logo Thera" loading="lazy"
+                        aria-label="Logo Thera">
+                </picture>
+            </a>
+           
+            <!-- Sección de búsqueda, cuenta y carrito, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="cuenta.html" title="Cuenta" class="header__nav--link">CUENTA</a></li>
+                <!-- Sección de Carrito -->
+                <li class="header__nav--item"><a href="carrito.html" title="Carrito" class="header__nav--link cart-container">
+                        CARRITO<span class="cart-badge">0</span></a></li>
+                <li class="header__nav--item">
+                    <!-- Sección de Búsqueda -->
+                    <form action="#" method="post" class="header__nav--search">
+                        <input type="text" placeholder="BUSCAR..." id="buscador" name="buscador" class="search-input">
+                        <button type="submit" title="Buscar" class="search-button">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Sección de Anuncio Promocional, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="header--advert">
+            <div class="header__advert--content">
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección de productos en la tienda
+        Descripción: En esta sección se muestra una cuadrícula de productos con filtros laterales para categorías y dietas. Cada producto tiene una imagen, nombre, descripción, precio, calificación y un botón para añadir al carrito. -->
+        <div class="shop">
+            <div class="shop__container">
+                <!-- Sección de encabezado de la tienda -->
+                <section class="shop__header">
+                    <h1 class="shop__title">Nuestra Colección de <span class="about__tag">&nbsp;Gelatos&nbsp;</span>
+                    </h1>
+                    <p class="shop__text">Mostrando 6 sabores únicos</p>
+                </section>
+                <!-- Sección de filtros y productos -->
+                <div class="shop__layout">
+                    <aside class="shop__side">
+                        <!-- Sección de filtros laterales para categorías y dietas -->
+                        <div class="shop__product--group">
+                            <h2 class="shop__product--title">Categorías</h2>
+                            <ul class="shop__product--list">
+                                <li><label><input type="checkbox" checked> Todos</label></li>
+                                <li><label><input type="checkbox"> Best Sellers</label></li>
+                                <li><label><input type="checkbox"> Sabores de verano</label></li>
+                                <li><label><input type="checkbox"> Edición Limitada</label></li>
+                            </ul>
+                        </div>
+                        <!-- Sección de filtros laterales para categorías y dietas -->
+                        <div class="shop__product--group">
+                            <h3 class="shop__product--title">Dietas</h3>
+                            <ul class="shop__product--list">
+                                <li><label><input type="checkbox"> Sin Azúcar</label></li>
+                                <li><label><input type="checkbox"> Keto Friendly</label></li>
+                                <li><label><input type="checkbox"> Vegano</label></li>
+                            </ul>
+                        </div>
+                    </aside>
+                    <!-- Sección de productos en la tienda -->
+                    <div class="shop__products">
+                        <div class="shop__product--grid">
+                            <!-- Sección de tarjeta de producto con imagen, nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                            <article class="product-card product-card--efect">
+                                <div class="product-card__image-box">
+                                    <span class="product-card__tag">Nuevo</span>
+                                    <a href="producto.html" title="Helado de Espresso Napolitano">
+                                        <!-- Sección de imágenes responsivas utilizando la etiqueta <picture> para mostrar diferentes formatos de imagen según el navegador -->
+                                        <picture>
+                                            <source srcset="images/espresso-napolitano.webp" type="image/webp">
+                                            <source srcset="images/espresso-napolitano.jpg" type="image/jpeg">
+                                            <img src="images/espresso-napolitano.webp"
+                                                alt="Helado de Espresso Napolitano" class="product-card__img"
+                                                title="Helado de Espresso Napolitano" loading="lazy"
+                                                aria-label="Helado de Espresso Napolitano">
+                                        </picture>
+                                    </a>
+                                </div>
+                                <!-- Contenido de información del producto con nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                                <div class="product-card__info">
+                                    <h2 class="product-card__name">Espresso Napolitano</h2>
+                                    <p class="product-card__text">Helado de café y caramelo.</p>
+                                    <div class="product-card__footer">
+                                        <span class="product-card__price">10.00 €</span>
+                                        <div class="product-card__rating">★ 5.0</div>
+                                    </div>
+                                    <button class="button js-add-to-cart" title="Añadir al carrito" data-nombre="Espresso Napolitano"
+                                        data-precio="10.00" data-imagen="images/espresso-napolitano.jpg">Añadir al
+                                        carrito</button>
+                                </div>
+                            </article>
+
+                            <!-- Sección de tarjeta de producto con imagen, nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                            <article class="product-card product-card--efect">
+                                <div class="product-card__image-box">
+                                    <span class="product-card__tag">Nuevo</span>
+                                    <a href="producto.html" title="Helado de Pistacchio">
+                                        <!-- Sección de imágenes responsivas utilizando la etiqueta <picture> para mostrar diferentes formatos de imagen según el navegador -->
+                                        <picture>
+                                            <source srcset="images/pistacchio.webp" type="image/webp">
+                                            <source srcset="images/pistacchio.jpg" type="image/jpg">
+                                            <img src="images/pistacchio.webp" alt="Helado de Pistacho"
+                                                class="product-card__img" title="Helado de Pistacho" loading="lazy"
+                                                aria-label="Helado de Pistacho">
+                                        </picture>
+                                    </a>
+                                </div>
+
+                                <!-- Contenido de información del producto con nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                                <div class="product-card__info">
+                                    <h2 class="product-card__name">Pistacchio</h2>
+                                    <p class="product-card__text">Hecho con pistachos reales de Bronte.</p>
+                                    <div class="product-card__footer">
+                                        <span class="product-card__price">12.50 €</span>
+                                        <div class="product-card__rating">★ 4.9</div>
+                                    </div>
+                                    <button class="button js-add-to-cart" title="Añadir al carrito" data-nombre="Pistacchio" data-precio="12.50"
+                                        data-imagen="images/pistacchio.jpg">Añadir al carrito</button>
+                                </div>
+                            </article>
+
+                            <!-- Sección de tarjeta de producto con imagen, nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                            <article class="product-card product-card--efect">
+                                <div class="product-card__image-box">
+                                    <span class="product-card__tag">Nuevo</span>
+                                    <a href="producto.html" title="Helado de Mirtilli Selvatici">
+                                        <!-- Sección de imágenes responsivas utilizando la etiqueta <picture> para mostrar diferentes formatos de imagen según el navegador -->
+                                        <picture>
+                                            <source srcset="images/mirtilli-selvatici.webp" type="image/webp">
+                                            <source srcset="images/mirtilli-selvatici.jpg" type="image/jpg">
+                                            <img src="images/mirtilli-selvatici.webp" alt="Helado de Mirtilli Selvatici"
+                                                class="product-card__img" title="Helado de Mirtilli Selvatici"
+                                                loading="lazy" aria-label="Helado de Mirtilli Selvatici">
+                                        </picture>
+                                    </a>
+                                </div>
+
+                                <!-- Contenido de información del producto con nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                                <div class="product-card__info">
+                                    <h2 class="product-card__name">Mirtilli Selvatici</h2>
+                                    <p class="product-card__text">Frutas silvestres de la región de Trentino.</p>
+                                    <div class="product-card__footer">
+                                        <span class="product-card__price">11.00 €</span>
+                                        <div class="product-card__rating">★ 5.0</div>
+                                    </div>
+                                    <button class="button js-add-to-cart" title="Añadir al carrito" data-nombre="Mirtilli Selvatici"
+                                        data-precio="11.00" data-imagen="images/mirtilli-selvatici.jpg">Añadir al
+                                        carrito</button>
+                                </div>
+                            </article>
+
+                            <!-- Sección de tarjeta de producto con imagen, nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                            <article class="product-card product-card--efect">
+                                <div class="product-card__image-box">
+                                    <span class="product-card__tag">Nuevo</span>
+                                    <a href="producto.html" title="Helado de Albacocca">
+                                        <!-- Sección de imágenes responsivas utilizando la etiqueta <picture> para mostrar diferentes formatos de imagen según el navegador -->
+                                        <picture>
+                                            <source srcset="images/albacocca.webp" type="image/webp">
+                                            <source srcset="images/albacocca.jpg" type="image/jpg">
+                                            <img src="images/albacocca.webp" alt="Helado de Albacocca"
+                                                class="product-card__img" title="Helado de Albacocca" loading="lazy"
+                                                aria-label="Helado de Albacocca">
+                                        </picture>
+                                    </a>
+                                </div>
+
+                                <!-- Contenido de información del producto con nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                                <div class="product-card__info">
+                                    <h2 class="product-card__name">Albacocca</h2>
+                                    <p class="product-card__text">Durazno de la región de Trentino.</p>
+                                    <div class="product-card__footer">
+                                        <span class="product-card__price">11.00 €</span>
+                                        <div class="product-card__rating">★ 5.0</div>
+                                    </div>
+                                    <button class="button js-add-to-cart" title="Añadir al carrito" data-nombre="Albacocca" data-precio="11.00"
+                                        data-imagen="images/albacocca.jpg">Añadir al carrito</button>
+                                </div>
+                            </article>
+
+                            <!-- Sección de tarjeta de producto con imagen, nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                            <article class="product-card product-card--efect">
+                                <div class="product-card__image-box">
+                                    <span class="product-card__tag">Nuevo</span>
+                                    <a href="producto.html" title="Helado de Stracciarella Di Amarena">
+                                        <!-- Sección de imágenes responsivas utilizando la etiqueta <picture> para mostrar diferentes formatos de imagen según el navegador -->
+                                        <picture>
+                                            <source srcset="images/stracciarella-di-amarena.webp" type="image/webp">
+                                            <source srcset="images/stracciarella-di-amarena.jpg" type="image/jpg">
+                                            <img src="images/stracciarella-di-amarena.webp"
+                                                alt="Helado de Stracciarella Di Amarena" class="product-card__img"
+                                                title="Helado de Stracciarella Di Amarena" loading="lazy"
+                                                aria-label="Helado de Stracciarella Di Amarena">
+                                        </picture>
+                                    </a>
+                                </div>
+
+                                <!-- Contenido de información del producto con nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                                <div class="product-card__info">
+                                    <h2 class="product-card__name">Stracciarella Di Amarena</h2>
+                                    <p class="product-card__text">Helado de cerezas en crema.</p>
+                                    <div class="product-card__footer">
+                                        <span class="product-card__price">12.50 €</span>
+                                        <div class="product-card__rating">★ 4.9</div>
+                                    </div>
+                                    <button class="button js-add-to-cart" title="Añadir al carrito" data-nombre="Stracciarella Di Amarena"
+                                        data-precio="12.50" data-imagen="images/stracciarella-di-amarena.jpg">Añadir al
+                                        carrito</button>
+                                </div>
+                            </article>
+
+                            <!-- Sección de tarjeta de producto con imagen, nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                            <article class="product-card product-card--efect">
+                                <div class="product-card__image-box">
+                                    <span class="product-card__tag">Nuevo</span>
+                                    <a href="producto.html" title="Helado de Vaniglia Mandorlata">
+                                        <!-- Sección de imágenes responsivas utilizando la etiqueta <picture> para mostrar diferentes formatos de imagen según el navegador -->
+                                        <picture>
+                                            <source srcset="images/vaniglia-mandorlata.webp" type="image/webp">
+                                            <source srcset="images/vaniglia-mandorlata.jpg" type="image/jpg">
+                                            <img src="images/vaniglia-mandorlata.webp"
+                                                alt="Helado de Vaniglia Mandorlata" class="product-card__img"
+                                                title="Helado de Vaniglia Mandorlata" loading="lazy"
+                                                aria-label="Helado de Vaniglia Mandorlata">
+                                        </picture>
+                                    </a>
+                                </div>
+
+                                <!-- Contenido de información del producto con nombre, descripción, precio, calificación y botón de añadir al carrito -->
+                                <div class="product-card__info">
+                                    <h2 class="product-card__name">Vaniglia Mandorlata</h2>
+                                    <p class="product-card__text">Helado de vainilla y almendra.</p>
+                                    <div class="product-card__footer">
+                                        <span class="product-card__price">11.00 €</span>
+                                        <div class="product-card__rating">★ 5.0</div>
+                                    </div>
+                                    <button class="button js-add-to-cart" title="Añadir al carrito" data-nombre="Vaniglia Mandorlata"
+                                        data-precio="11.00" data-imagen="images/vaniglia-mandorlata.jpg">Añadir al
+                                        carrito</button>
+                                </div>
+                            </article>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección "Suscripción al Newsletter" 
+        Descripción: En esta sección se invita a los usuarios a suscribirse al newsletter para recibir lanzamientos de nuevos sabores griegos y un descuento exclusivo en su primera compra. -->
+        <section class="newsletter">
+            <div class="newsletter__container">
+                <h3 class="newsletter__title">¡Únete al Club del los <span class="about__tag">&nbsp;Helado de
+                        Yogurt&nbsp;</span>!</h3>
+                <p class="newsletter__description">Suscríbete para recibir lanzamientos de nuevos sabores griegos y un
+                    <strong>35% de
+                        descuento</strong> en tu primera compra.
+                </p>
+
+                <!-- Contenido de formulario de suscripción al newsletter -->
+                <form action="#" method="envio.php" class="newsletter__form">
+                    <!-- Campo de correo electrónico con etiqueta y botón de envío -->
+                    <div class="newsletter__group">
+                        <label for="email" class="newsletter__label"></label>
+                        <!-- El atributo "required" asegura que el campo no pueda quedar vacío al enviar el formulario, garantizando que los usuarios proporcionen su nombre completo para completar el proceso de registro. -->
+                        <input type="email" id="email" name="email" class="newsletter__input"
+                            placeholder="Correo electrónico" required>
+                        <!-- Botón de envío del formulario -->
+                        <button type="submit" title="Enviar" class="newsletter__button">Enviar</button>
+                    </div>
+
+                    <!-- Campo de consentimiento para aceptar los términos y condiciones con un enlace a la página de políticas -->
+                    <div class="newsletter__consent">
+                        <!-- El atributo "required" asegura que el campo no pueda quedar vacío al enviar el formulario, garantizando que los usuarios proporcionen su nombre completo para completar el proceso de registro. -->
+                        <input type="checkbox" id="consent" name="consent" class="newsletter__checkbox" required>
+                        <label for="consent" class="newsletter__label">Acepto los <a href="politicas.html" title="Términos y condiciones"
+                                class="form__link">términos y condiciones</a></label>
+                    </div>
+                </form>
+
+                <!-- Contenido de mensaje legal sobre la privacidad de los datos y la posibilidad de desuscribirse del newsletter en cualquier momento -->
+                <p class="newsletter__legal">Prometemos solo enviarte cosas dulces. Puedes desuscribirte cuando
+                    quieras.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sección de pie de página, se repite en todas las páginas para mantener la consistencia de navegación -->
+    <footer class="footer">
+        <div class="footer__container">
+            <!-- Sección de información de la marca, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <a href="index.html" title="Thera" class="footer__logo">
+                    <picture>
+                        <source srcset="images/logo-blanco.webp" type="image/webp">
+                        <source srcset="images/logo-blanco.png" type="image/png">
+                        <img src="images/logo-blanco.png" alt="Logo Thera" loading="lazy" title="Logo Thera">
+                    </picture>
+                </a>
+                <p class="footer__text">Llevando la tradición del yogurt griego a una experiencia helada inolvidable.
+                    Calidad artesanal en cada bocado.</p>
+                <!-- Sección de redes sociales, se repite en todas las páginas para mantener la consistencia de navegación -->
+                <div class="footer__social">
+                    <a href="https://www.pinterest.com" title="Pinterest" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/pinterest.svg" class="footer__social--img" alt="Pinterest" title="Pinterest"
+                            loading="lazy">
+                    </a>
+                    <a href="https://facebook.com" title="Facebook" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/facebook.svg" class="footer__social--img" alt="Facebook" title="Facebook"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.instagram.com" title="Instagram" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/instagram.svg" class="footer__social--img" alt="Instagram" title="Instagram"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.twitter.com" title="Twitter" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/twitter.svg" class="footer__social--img" alt="Twitter" title="Twitter"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.tiktok.com" title="TikTok" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/tiktok.svg" class="footer__social--img" alt="TikTok" title="TikTok"
+                            loading="lazy">
+                    </a>
+                </div>
+            </div>
+            <!-- Sección de enlaces de ayuda, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">AYUDA</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="preguntas.html" title="Preguntas Frecuentes"
+                            class="footer__link">PREGUNTAS FRECUENTES</a></li>
+                    <li class="footer__item"><a href="contacto.html" title="Contacto"
+                            class="footer__link">CONTÁCTANOS</a></li>
+                    <li class="footer__item"><a href="registrate.html" title="Registro"
+                            class="footer__link">REGÍSTRATE</a></li>
+                </ul>
+            </div>
+            <!-- Sección de enlaces de políticas, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">POLÍTICAS</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="politicas.html#terminos" title="Términos y Condiciones"
+                            class="footer__link">TÉRMINOS Y CONDICIONES</a></li>
+                    <li class="footer__item"><a href="politicas.html#cookies" title="Política de Cookies"
+                            class="footer__link">POLÍTICA DE COOKIES</a></li>
+                    <li class="footer__item"><a href="politicas.html#privacidad" title="Política de Privacidad"
+                            class="footer__link">POLÍTICA DE PRIVACIDAD</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Sección de derechos reservados, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="footer__bottom">
+            <p class="footer__copy">&copy; 2026 Thera. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

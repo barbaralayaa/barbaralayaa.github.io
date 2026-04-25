@@ -1,0 +1,2847 @@
+/* ———————————————————————————————————————————————————— *\
+  index.css
+  - Reset / Global
+  - Fuentes Tipográficas
+  - Variables (Custom Properties)
+  - Header (Componente Principal)
+  - Sección Anuncio
+  - Animaciones
+  - Responsive (Mobile & Tablets)
+  - Banner Principal (Hero)
+  - Sección About (Información Corporativa)
+  - Sección Nosotros (Valores Corporativos)
+  - Sección Sabores (Galería de Productos)
+  - Sección Beneficios (Iconos de Ventajas)
+  - Sección de newsletter (Suscripción)
+  - Footer (Información de contacto y enlaces)
+\* ———————————————————————————————————————————————————— */
+
+/* ————————————————— Reset / Global ————————————————— */
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+/* ————————————————— Fuentes Tipográficas ————————————————— */
+@font-face {
+    font-family: 'Playfair Display';
+    font-display: swap;
+    src: url('../font/PlayfairDisplay-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Josefin Sans';
+    font-display: swap;
+    src: url('../font/JosefinSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Josefin Sans Light';
+    font-display: swap;
+    src: url('../font/JosefinSans-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+/* ————————————————— Variables ————————————————— */
+:root {
+    /* Paleta de colores */
+    --lila-color: #aeb8fe;         /* Usado en enlaces y acentos */
+    --blanco-color: #ffffff;       /* Usado en fondos y texto claro */
+    --negro-color: #000000;        /* Usado en texto oscuro */
+    --lavanda-color: #CFCBE6;       /* Usado en fondos y acentos */
+    --blancocalido-color: #F7F5F2;     /* Usado en enlaces y bordes */
+    --textoprincipal-color: #1A1A1A;   /* Usado en texto principal */
+    --textosecundario-color: #6B6B6B;  /* Usado en texto secundario */
+    --ctaprincipal-color: #1A1A1A;      /* Fondo del Header */
+    --verdeneon-color: #A5F057;         /* Usado en badges y advert */
+    --lilaclaro-color: #DFC8EF;       /* Usado en fondos y acentos */
+    --modaro-color: #a6abf5;        /* Usado en fondos y acentos */
+    --lilamuyclaro-color: #f5f0f7;  /* Usado en fondos y acentos */
+
+    /* Tipografía Responsiva (Clamp) */
+    --font-size-h1: clamp(2.25rem, 6vw + 1rem, 4.5rem);
+    --font-size-h2: clamp(1.75rem, 4vw + 1rem, 3rem);
+    --font-size-h3: clamp(1.4rem, 3vw + 0.5rem, 2rem);
+    --font-size-body-big: clamp(1.3rem, 1vw + 1rem, 1.55rem);
+    --font-size-body: clamp(1.125rem, 0.8vw + 0.75rem, 1.3125rem);
+    --font-size-small: clamp(0.9rem, 0.4vw + 0.6rem, 1.05rem);
+}
+
+/* ————————————————— Header ————————————————— */
+/* Descripción: Contenedor principal y navegación superior.
+ * Estructura:
+ * - .header
+ * - .header__nav
+ * - .header__nav--list
+ * - .header__nav--item
+ * - .header__nav--link
+ * - .header__nav--search
+ * - .header__nav--logo
+ */
+
+.header {
+    width: 100%;
+    position: sticky; /* FIX: Posicionamiento pegajoso */
+    top: 0;
+    z-index: 1;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 7.5rem; 
+    height: 4.375rem;   
+    background-color: var(--ctaprincipal-color);
+}
+
+.header__nav--list {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.header__nav--item {
+    margin: 0 0.625rem; 
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: var(--font-size-body-small);
+}
+
+.header__nav--link {
+    color: var(--blancocalido-color);
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.header__nav--link:hover {
+    padding: 0.25rem; 
+    border-bottom: 0.125rem solid var(--blancocalido-color); 
+}
+
+.header__nav--search {
+    display: flex;
+    align-items: center;
+}
+
+.search-input {
+    padding: 0.375rem 0.75rem; 
+    border: 0.125rem solid var(--blancocalido-color); 
+    border-radius: 1.25rem; 
+    font-size: var(--font-size-body-small);
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--lila-color);
+}
+
+.active {
+    padding: 0.25rem; 
+    border-bottom: 0.125rem solid var(--blancocalido-color); 
+}
+
+.header__nav--logo img {
+    width: 9.375rem; 
+}
+
+/* ————————————————— Carrito ————————————————— */
+/* Descripción: Elementos relacionados al carrito de compras.
+ * Estructura:
+ * - .cart-container
+ * - .cart-badge
+ */
+
+.cart-container {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.cart-badge {
+    background-color: var(--verdeneon-color);
+    color: var(--negro-color);
+    font-size: var(--font-size-body-small);
+    width: 1.5625rem;  
+    height: 1.5625rem; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    position: absolute;
+    right: -1.875rem; 
+}
+
+/* ————————————————— Anuncio ————————————————— */
+/* Descripción: Sección de anuncios con animación de desplazamiento.
+ * Estructura:
+ * - .header--advert
+ * - .header__advert--content
+ */ 
+
+.header--advert {
+    width: 100%;
+    background-color: var(--verdeneon-color);
+    overflow: hidden; /* FIX: Evita desborde por animación */
+    border-top: 0.0625rem solid var(--negro-color);    
+    border-bottom: 0.0625rem solid var(--negro-color); 
+    padding: 0.75rem 0; 
+    display: flex;
+    align-items: center;
+}
+
+.header__advert--content {
+    display: flex;
+    white-space: nowrap;
+    gap: 0;
+    animation: scroll 25s linear infinite;
+    font-family: 'Josefin Sans', Arial, sans-serif;
+    font-size: var(--font-size-body-small);
+    letter-spacing: 0.0625rem; 
+    text-transform: uppercase;
+    color: var(--textoprincipal-color);
+    padding: 0 2.5rem; 
+}
+
+@keyframes scroll {
+    0% { 
+        transform: translateX(0); 
+    }
+    100% { 
+        transform: translateX(-50%); 
+    }
+}
+
+.header--advert:hover .header__advert--content {
+    animation-play-state: paused;
+}
+
+/* ————————————————— Controles Desktop ————————————————— */
+/* Ocultación de elementos de menú móvil en escritorio.*/
+.header__menu-checkbox,
+.header__menu-btn {
+    display: none;
+}
+
+/* ————————————————— Media Queries ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Responsive - Tablets (969px - 1024px) */
+@media (min-width: 969px) and (max-width: 1024px) {
+    /* Descripción: Ajustes de padding y logo para tablets. */
+    .header__nav {
+        padding: 0 3rem; 
+    }
+
+    .header__nav--logo img {
+        width: 7.5rem; 
+    }
+}
+
+/* Responsive - Tablets / Mobile (677px - 968px) */
+@media (min-width: 677px) and (max-width: 968px) {
+    /* Descripción: Ajustes para dispositivos medianos. */
+    .header__nav {
+        height: 3.75rem; 
+        padding: 0 1.5rem;
+    }
+
+    .header__nav--search {
+        display: none;
+    }
+
+    .header__nav--list {
+        gap: 0.625rem;
+    }
+
+    .header__nav--item {
+        font-size: 0.875rem;
+    }
+
+    .header__nav--search {
+        display: none;
+    }
+}
+
+/* Responsive Mobile (max-width 676px) */
+@media  (max-width: 676px) {
+    /* Descripción: Lógica y estilos para el menú hamburguesa móvil. */
+
+    .header__nav {
+        padding: 0 1.25rem; 
+    }
+
+    .header__menu-btn {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 1.875rem; 
+        height: 1.25rem;
+        cursor: pointer;
+        z-index: 2;
+    }
+
+    .header__menu-btn span {
+        width: 100%;
+        height: 0.1875rem;
+        background-color: var(--blancocalido-color);
+        transition: transform 0.3s ease;
+    }
+
+    .header__nav--list {
+        position: fixed;
+        top: 4.375rem; 
+        left: -100%; 
+        flex-direction: column;
+        background-color: var(--ctaprincipal-color);
+        width: 100%;
+        height: calc(100vh - 70px);
+        transition: left 0.4s ease;
+        padding-top: 3.125rem;
+        align-items: center;
+        z-index: 3;
+    }
+
+    .header__nav--list:last-of-type {
+        background-color: transparent; 
+        top: 40%; 
+        height: 70vh;
+    }
+
+    .header__nav--item {
+        margin: 1.25rem 0;
+        font-size: var(--font-size-body-big);
+    }
+
+    .header__menu-checkbox:checked~.header__nav--list {
+        left: 0;
+    }
+
+    .header__menu-checkbox:checked+.header__menu-btn span:nth-child(1) {
+        transform: translateY(8.5px) rotate(45deg);
+    }
+
+    .header__menu-checkbox:checked+.header__menu-btn span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .header__menu-checkbox:checked+.header__menu-btn span:nth-child(3) {
+        transform: translateY(-8.5px) rotate(-45deg);
+    }
+
+    .header__nav--logo {
+        order: -1; 
+    }
+
+    .header__nav--logo img {
+        width: 6.25rem; 
+    }
+
+    .header__nav--search {
+        display: none;
+    }
+}
+
+
+/* ————————————————— Banner Principal ————————————————— */
+/* Descripción: Sección hero que divide la pantalla en bloques de color con texto e imagen.
+ * Estructura:
+ * - .hero (grid container)
+ * - .hero__dual-block (flex wrapper)
+ * - .hero__dual-block__container
+ * - .hero__dual-block__content
+ * - .hero__dual-block__image-wrapper
+ * - .container__buttons
+ */
+
+.hero {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* FIX: Divide el banner en 2 columnas iguales */
+    min-height: 100vh; 
+    width: 100%;
+}
+
+.hero__dual-block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3.75rem;
+}
+
+/* Modificadores de fondo */
+.hero__dual-block--morado {
+    background-color: var(--modaro-color);
+}
+
+.hero__dual-block--lavanda {
+    background-color: var(--lavanda-color);
+}
+
+.hero__dual-block-container {
+display: flex;
+    align-items: center;
+    gap: 2rem;
+    width: 100%; /* Ocupa todo el ancho del grid */
+}
+
+.hero__dual-block-content {
+    flex: 1 1 50%; /* Crece, se encoge y su base es el 50% */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    min-width: 0; /* Evita que el texto desborde el 50% */
+}
+
+.hero__dual-block-image-wrapper {
+    flex: 1 1 50%; /* Fuerza a que la imagen también quiera el 50% */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0; /* Evita que la imagen desborde el 50% */
+}
+
+.hero__dual-block-image {
+    max-width: 100%; /* Cambia width: 100% por max-width */
+    height: auto;
+    object-fit: contain;
+}
+
+.hero__dual-block-tag {
+    font-size: 0.8rem;
+    color: var(--textoprincipal-color);
+    background-color: var(--blancocalido-color);
+    padding: 6px 16px;
+    border-radius: 50px;
+    border: 1px solid var(--textoprincipal-color);
+    margin: 0 0 1.25rem 0;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.hero__dual-block-title {
+   font-size: var(--font-size-h1);
+   font-weight: 900;
+    margin: 0 0 1.25rem 0;
+    line-height: 1.1;
+    font-family: 'Playfair Display', serif;
+    color: var(--textoprincipal-color);
+}
+
+.hero__dual-block-description {
+    font-size: var(--font-size-body);
+    font-family: 'Josefin Sans Light', sans-serif;
+    color: var(--textoprincipal-color);
+    margin: 0 0 1.875rem 0;
+    line-height: 1.6;
+}
+
+.container__buttons {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+}
+
+.button {
+    display: inline-block;
+    padding: 0.75rem 1.875rem;
+    background-color: var(--blancocalido-color);
+    border: var(--ctaprincipal-color) solid 0.0938rem; 
+    color: var(--ctaprincipal-color);
+    font-family: 'Josefin Sans', sans-serif;
+    border-radius: 3.125rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: var(--font-size-body-small);
+    transition: transform 0.3s ease; /* FIX: Efecto suave en la interacción */
+    text-align: center;
+}
+
+.button:hover {
+    background-color: var(--ctaprincipal-color);
+    border: var(--blancocalido-color) solid 0.0938rem;
+    color: var(--blancocalido-color);
+    transform: translateY(-2px); /* FIX: Feedback visual de elevación */
+}
+
+
+/* ————————————————— Media Queries Hero ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Tablets (969px - 1024px) */
+@media (min-width: 969px) and (max-width: 1024px) {
+    /* Descripción: Ajustes menores de espaciado para pantallas medianas-grandes. */
+    .hero {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero__dual-block {
+        padding: 3.125rem 2.5rem;
+    }
+
+    .hero__dual-block__container {
+        gap: 2.5rem;
+    }
+
+    .hero__dual-block__title {
+        font-size: clamp(1.75rem, 4vw + 1rem, 3rem);
+    }
+
+    .hero__dual-block__description {
+        font-size: var(--font-size-body-small);
+    }
+}
+
+/* Tablets / Mobile (677px - 968px) */
+@media (min-width: 677px) and (max-width: 968px) {
+    /* Descripción: Cambio de grid a una sola columna y reordenamiento de contenido. */
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .hero__dual-block {
+        padding: 2.5rem 1.875rem;
+    }
+
+    .hero__dual-block__container {
+        flex-direction: column-reverse; /* FIX: Imagen arriba del texto en tablet */
+        gap: 1.875rem;
+        max-width: 100%;
+    }
+
+    .hero__dual-block__content {
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero__dual-block__title {
+        font-size: clamp(1.4rem, 3vw + 0.5rem, 2rem);
+    }
+
+    .hero__dual-block__image-wrapper {
+        width: 100%;
+        max-width: 18.75rem; /* FIX: Limita el tamaño de la imagen en tablet */
+    }
+
+    .container__buttons {
+        justify-content: center;
+    }
+}
+
+/* Mobile (max-width 676px) */
+@media (max-width: 676px) {
+    /* Descripción: Reducción de fuentes y márgenes para teléfonos. */
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .hero__dual-block {
+        padding: 1.875rem 1.25rem;
+    }
+
+    .hero__dual-block__container {
+        flex-direction: column-reverse;
+        gap: 1.5625rem;
+        max-width: 100%;
+    }
+
+    .hero__dual-block__content {
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero__dual-block__title {
+        font-size: clamp(1.3rem, 2vw + 0.8rem, 1.8rem);
+    }
+
+    .hero__dual-block__description {
+        font-size: var(--font-size-body-small);
+        margin: 0 0 1.25rem 0;
+    }
+
+    .hero__dual-block__tag {
+        font-size: 0.7rem;
+        padding: 0.3125rem 0.75rem;
+    }
+
+    .hero__dual-block__image-wrapper {
+        width: 100%;
+        max-width: 15.625rem; /* FIX: Limita el tamaño de la imagen en mobile */
+    }
+
+    .button {
+        padding: 0.625rem 1.5rem;
+        font-size: 0.75rem;
+    }
+
+    .container__buttons {
+        justify-content: center;
+    }
+}
+
+/* ————————————————— Sección About ————————————————— */
+/* Descripción: Información corporativa con títulos estilizados y sistema de acordeón/cards.
+ * Estructura:
+ * - .about (container)
+ * - .about__content
+ * - .about__title
+ * - .about__text
+ * - .about__cards
+ * - .about__item
+ * - .item-content
+ */
+
+.about {
+    background-color: var(--lilamuyclaro-color);
+    align-items: center; /* FIX: Centrado vertical del contenido */
+    padding: 3.125rem; 
+}
+
+.about__content {
+    padding: 0 5%; /* FIX: Separación de seguridad respecto a los bordes */
+}
+
+.about__title {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-h2);
+    color: var(--textoprincipal-color);
+    margin: 0 auto 1.875rem; 
+}
+
+.about__title a {
+    color: var(--ctaprincipal-color);
+    text-decoration: none; 
+    text-decoration: underline;
+    text-decoration-color: var(--azulneon-color);
+    text-decoration-style: wavy; /* FIX: Estilo decorativo ondulado */
+    text-decoration-thickness: 0.3125rem;
+}
+
+.about__tag {
+    color: var(--blanco-color);
+    background-color: var(--modaro-color);
+}
+
+.about__text {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body-big);
+    color: var(--textoprincipal-color);
+    margin: 0 auto 1.25rem; 
+    line-height: 1.6;
+    hyphens: auto; /* BUG: Previene desbordes en palabras muy largas */
+}
+
+.about__cards {
+    display: flex;
+    gap: 1.25rem;
+    text-align: center;
+}
+
+.about__item {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+.item-content {
+    max-height: 0;
+    overflow: hidden; /* FIX: Oculta el contenido para lógica de acordeón */
+    transition: max-height 0.4s ease; 
+}
+
+.active .item-content {
+    max-height: 12.5rem; /* FIX: Altura máxima al estar desplegado */
+    margin: 0.625rem 0;
+}
+
+.item-title {
+    cursor: pointer;
+    position: relative;
+}
+
+.item-title::after {
+    position: absolute;
+    right: 0;
+    font-size: 1.2rem;
+}
+
+/* ————————————————— Media Queries About ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Responsive Mobile (max-width 676px) */
+@media (max-width: 676px) {
+    /* Descripción: Ajustes de legibilidad para dispositivos móviles. */
+    .about__title {
+        font-size: 1.8rem;
+    }
+
+    .about__description {
+        font-size: 1.2rem;
+    }
+}
+
+/* ————————————————— Sección Nosotros (Valores) ————————————————— */
+/* Descripción: Contenedor con listado de valores corporativos en formato grid.
+ * Estructura:
+ * - .values__container (grid principal)
+ * - .values__title
+ * - .values__description
+ * - .values__list-wrapper (caja negra)
+ * - .values__list
+ */
+
+.values__container {
+    background-color: var(--lilaclaro-color);
+    display: grid;
+    grid-template-columns: 1fr 1.2fr; /* FIX: Lado derecho ligeramente más ancho para la lista */
+    align-items: center;
+    padding: 3.125rem;
+    border-radius: 2.5rem;
+    border: 0.0625rem solid var(--textoprincipal-color);
+}
+
+.values__title {
+    font-size: var(--font-size-h2);
+    font-family: 'Playfair Display', serif;
+    color: var(--textoprincipal-color);
+    margin: 0 0 1.25rem 0;
+}
+
+.values__title-highlight {
+    position: relative;
+    display: inline-block;
+}
+
+.values__description {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body);
+    color: var(--textoprincipal-color);
+    margin: 0 0 1.875rem 0;
+}
+
+.values__list-wrapper {
+    background-color: var(--negro-color);
+    border-radius: 2.1875rem;
+    padding: 3.125rem;
+}
+
+.values__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5625rem;
+    list-style: none;
+}
+
+.values__item {
+    color: var(--blancocalido-color);
+    text-transform: uppercase;
+    font-size: var(--font-size-body-small);
+    font-weight: bold;
+    text-decoration: line-through; /* BUG: Tachado intencional según diseño */
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.values__item::before {
+    content: "x"; /* FIX: Marcador personalizado mediante pseudo-elemento */
+    text-decoration: none;
+    color: var(--verdeneon-color);
+}
+
+/* ————————————————— Sección Sabores ————————————————— */
+/* Descripción: Galería de productos con tarjetas animadas y efectos hover.
+ * Estructura:
+ * - .product-gallery
+ * - .product-gallery__grid
+ * - .product-card (card individual)
+ * - .product-card__image-box
+ * - .product-card__labels
+ */
+
+.product-gallery {
+    padding: 6.25rem 5%;
+    background-color: var(--lavanda-color);
+    text-align: center;
+}
+
+.product-gallery__header {
+    margin: 0 0 3.75rem 0;
+}
+
+.product-gallery__title {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-h2);
+    color: var(--textoprincipal-color);
+}
+
+.product-gallery__text {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body-big);
+    line-height: 1.6;
+    color: var(--textoprincipal-color);
+    margin: 1.25rem;
+}
+
+.product-gallery__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(18.75rem, 1fr));
+    gap: 1.875rem;
+    max-width: 75rem;
+    margin: 0 auto;
+}
+
+.product-card {
+    background: var(--blanco-color);
+    border-radius: 2.5rem;
+    padding: 2.5rem 1.25rem;
+    border: 1px solid var(--textoprincipal-color);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-card--efect:hover {
+    background-color: var(--lilamuyclaro-color);
+}
+
+.product-card:hover {
+    transform: translateY(-0.625rem);
+    box-shadow: 0.625rem 0.625rem 0px var(--textosecundario-color);
+}
+
+.product-card__image-box {
+    width: 15.625rem;
+    height: 15.625rem;
+    margin: 0 0 1.25rem 0;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-card__image-box {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.product-card__img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 1.875rem;
+}
+
+.product-card__name {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-body-big);
+    margin: 0 0 0.625rem 0;
+    color: var(--textoprincipal-color);
+}
+
+.product-card__text {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body-small);
+    color: var(--textosecundario-color);
+    margin: 0 0 1.25rem 0;
+}
+
+.product-card__labels {
+    display: flex;
+    gap: 0.625rem;
+    justify-content: center;
+}
+
+.product-card__tag {
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: var(--blancocalido-color);
+    border: 1px solid var(--textoprincipal-color);
+    padding: 0.25rem 0.75rem;
+    border-radius: 1.25rem;
+    margin: 0.625rem;
+    position: absolute;
+}
+
+/* ————————————————— Sección Beneficios ————————————————— */
+/* Descripción: Banner de beneficios con imagen de fondo y lista de iconos.
+ * Estructura:
+ * - .benefits (outer container)
+ * - .benefits__card (grid inner card)
+ * - .benefits__content
+ * - .benefits__list (grid)
+ */
+
+.benefits {
+    background-color: var(--lavanda-color);
+    justify-items: center;
+    padding: 3.75rem 5%;
+}
+
+.benefits__card {
+    background: var(--lilamuyclaro-color);
+    max-width: 68.75rem;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 2.5rem;
+    border: 0.0625rem solid var(--textoprincipal-color);
+    overflow: hidden;
+    position: relative;
+    background-image: url(../images/banner-beneficios.png); /* BUG: Verificar ruta si la imagen no carga */
+    background-size: cover;
+    background-position: center;
+}
+
+.benefits__empty {
+    display: flex; /* FIX: Espacio reservado para visibilidad de la imagen de fondo */
+}
+
+.benefits__content {
+    padding: 3.75rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.benefits__title {
+    font-size: var(--font-size-h2);
+    font-family: 'Playfair Display', sans-serif;
+    color: var(--textoprincipal-color);
+    line-height: 1.3;
+}
+
+.benefits__highlight {
+    position: relative;
+    display: inline-block;
+}
+
+.benefits__subtitle {
+    font-size: var(--font-size-body);
+    color: var(--textoprincipal-color);
+    font-family: 'Josefin Sans Light', sans-serif;
+    margin: 1.25rem 0;
+    max-width: 25rem;
+}
+
+.benefits__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    margin: 0 0 2.5rem 0;
+}
+
+.benefit__item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.benefits__icon {
+    width: 2.1875rem;
+    height: 2.1875rem;
+    background: var(--blancocalido-color);
+    border: 0.0625rem solid var(--textoprincipal-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.benefits__text {
+    font-size: var(--font-size-body-small);
+    line-height: 1.3;
+    font-family: 'Josefin Sans Light', sans-serif;
+    color: var(--textoprincipal-color);
+}
+
+strong {
+    font-weight: 900;
+    color: var(--ctaprincipal-color);
+}
+
+/* ————————————————— Media Queries (Valores/Beneficios) ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Responsive Mobile (max-width 676px) */
+@media (max-width: 676px) {
+    /* Descripción: Adaptación de grids a columnas únicas para dispositivos móviles. */
+    .values__container {
+        grid-template-columns: 1fr;
+    }
+
+    .about__title,
+    .values__title {
+        font-size: 2.5rem;
+    }
+
+    .about__text {
+        font-size: 1.2rem;
+    }
+
+    .values__list {
+        grid-template-columns: 1fr;
+    }
+
+    .promo__card {
+        grid-template-columns: 1fr;
+    }
+
+    .promo__visual {
+        order: 2; /* FIX: Reordena la imagen para que aparezca después del texto */
+    }
+
+    .promo__benefits {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ————————————————— Sección Newsletter ————————————————— */
+/* Descripción: Bloque de suscripción con diseño curvo y validación legal.
+ * Estructura:
+ * - .newsletter (container principal)
+ * - .newsletter__container (wrapper de contenido)
+ * - .newsletter__form (formulario)
+ * - .newsletter__group (input + button wrapper)
+ * - .newsletter__consent (checkbox + legal)
+ */
+
+.newsletter {
+    padding: 3.75rem 5%;
+    background-color: var(--modaro-color);
+    justify-content: center; /* FIX: Centrado vertical del contenido interno */
+}
+
+.newsletter__container {
+    text-align: center;
+    padding: 3.125rem 1.875rem;
+}
+
+.newsletter__title {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-h2);
+    font-weight: 900;
+    margin: 0 0 0.9375rem 0;
+    color: var(--textoprincipal-color);
+}
+
+.newsletter__description {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-h3);
+    color: var(--blancocalido-color);
+    margin: 0 0 1.875rem 0;
+}
+
+.newsletter__form {
+    max-width: 31.25rem;
+    margin: 0 auto;
+}
+
+.newsletter__group {
+    display: flex;
+    gap: 0.625rem;
+    background-color: var(--blancocalido-color);
+    padding: 0.3125rem;
+    border: 1px solid var(--textoprincipal-color);
+    border-radius: 50px; /* FIX: Estilo de "píldora" curvo */
+    overflow: hidden;
+}
+
+.newsletter__input {
+    flex: 1;
+    border: none;
+    padding: 0.75rem 1.25rem;
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body);
+    outline: none;
+    border-radius: 50px;
+    background-color: transparent;
+}
+
+.newsletter__button {
+    font-family: 'Josefin Sans', sans-serif;
+    background-color: var(--verdeneon-color);
+    border: 1px solid var(--textoprincipal-color);
+    padding: 0.625rem 1.5625rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.newsletter__button:hover {
+    background-color: var(--textoprincipal-color);
+    color: var(--verdeneon-color);
+}
+
+.newsletter__label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0.9375rem;
+    justify-content: center;
+    color: var(--blancocalido-color);
+}
+
+.newsletter__consent {
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    gap: 0.625rem;
+    margin: 1.25rem 0 0 0;
+    color: var(--blancocalido-color);
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body);
+    cursor: pointer;
+}
+
+.newsletter__checkbox {
+    width: 1.125rem;
+    height: 1.125rem;
+    cursor: pointer;
+}
+
+.newsletter__legal {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body);
+    color: var(--blancocalido-color);
+    margin: 1.25rem 0 0 0;
+}
+
+.form__link {
+    color: var(--verdeneon-color);
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.form__link:hover {
+    color: var(--blancocalido-color);
+}
+
+/* ————————————————— Sección Footer ————————————————— */
+/* Descripción: Pie de página con información de marca, navegación y redes sociales.
+ * Estructura:
+ * - .footer (outer box)
+ * - .footer__container (grid layout)
+ * - .footer__logo
+ * - .footer__list (navegación footer)
+ * - .footer__social
+ * - .footer__bottom (copyright)
+ */
+
+.footer {
+    background-color: var(--negro-color);
+    padding: 3.75rem 5% 1.25rem;
+}
+
+.footer__container {
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr; /* FIX: La marca ocupa el doble que las columnas de links */
+}
+
+.footer__logo img {
+    width: 9.375rem;
+    margin: -1.875rem 0 0 -1.0625rem;
+}
+
+.footer__text {
+    line-height: 1.6;
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body-small);
+    color: var(--textosecundario-color);
+    max-width: 18.75rem;
+}
+
+.footer__title {
+    display: block;
+    font-size: var(--font-size-body);
+    margin: 0 0 1.25rem 0;
+    color: var(--blancocalido-color);
+    text-transform: uppercase;
+    letter-spacing: 0.0625rem;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+.footer__list {
+    list-style: none;
+    padding: 0;
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body-small);
+}
+
+.footer__item {
+    margin: 0 0 0.625rem 0;
+}
+
+.footer__link {
+    color: var(--textosecundario-color);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer__link:hover {
+    color: var(--blancocalido-color);
+}
+
+.footer__social {
+    display: flex;
+    gap: 0.625rem;
+    margin: 1.25rem 0;
+}
+
+.footer__social-link {
+    display: inline-block;
+    width: fit-content;
+}
+
+.footer__social--img {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.footer__bottom {
+    margin: 3.125rem 0 0 0;
+    padding-top: 1.25rem; 
+    border-top: 0.0625rem solid var(--textosecundario-color);
+    text-align: center;
+}
+
+.footer__copy {
+    font-size: var(--font-size-small);
+    font-family: 'Josefin Sans Light', sans-serif;
+    color: var(--textosecundario-color);
+}
+
+/* ————————————————— Media Queries (Newsletter/Footer) ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Responsive Mobile (max-width 768px) */
+@media (max-width: 768px) {
+    /* Descripción: Adaptaciones para Newsletter y Footer en versión móvil. */
+    /* Newsletter Mobile */
+    .newsletter__group {
+        flex-direction: column; /* FIX: Apilado vertical del formulario */
+        background: transparent;
+        border: none;
+        gap: 0.9375rem;
+    }
+
+    .newsletter__input {
+        background-color: var(--blancocalido-color);
+        border: 0.0625rem solid var(--negro-color);
+        padding: 0.9375rem; 
+        margin: 0.1875rem; 
+    }
+
+    .newsletter__button {
+        padding: 0.9375rem; 
+        margin: 0.1875rem; 
+    }
+
+    /* Footer Mobile */
+    .footer__container {
+        grid-template-columns: 1fr; /* FIX: Grid de una sola columna */
+        text-align: center;
+    }
+
+    .footer__text {
+        margin: 0 auto;
+    }
+
+    .footer__social {
+        justify-content: center;
+    }
+}
+
+/* ———————————————————————————————————————————————————— *\
+  Pagina de tienda
+  Descripción: Estilos para la vista de catálogo con filtros laterales y grid de productos.
+  Estructura:
+  - .shop (Layout Principal)
+  - .shop__side (Filtros y Categorías)
+  - .shop__product--grid (Listado de Productos)
+  - .product-card__footer (Detalles de Card)
+  - .cart-notification (Notificación de Carrito)
+  - Animación
+  - Responsive
+\* ———————————————————————————————————————————————————— */
+
+/* ————————————————— Container Principal ————————————————— */
+/* Descripción: Estilos base y espaciado de la vista de catálogo. */
+
+.shop {
+    padding: 5rem 5%;
+    background-color: var(--lilamuyclaro-color);
+    font-family: 'Inter', sans-serif;
+}
+
+.shop__container {
+    margin: 0 auto;
+}
+
+.shop__header {
+    text-align: center;
+    margin: 3.125rem;
+}
+
+.shop__title {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-h1);
+    margin: 0 0 0.625rem 0;
+}
+
+.shop__text {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body-big);
+    color: var(--textoprincipal-color);
+    margin: 0.625rem auto 1.875rem;
+}
+
+.shop__layout {
+    display: grid;
+    grid-template-columns: 15.625rem 1fr;
+    gap: 2.5rem;
+}
+
+/* ————————————————— Columna Lateral ————————————————— */
+/* Descripción: Navegación de categorías con posicionamiento persistente. */
+
+.shop__side {
+    padding: 1.5625rem;
+    position: sticky;
+    top: 6.25rem;
+    height: fit-content;
+}
+
+.shop__product--group {
+    margin: 0 0 1.875rem 0;
+}
+
+.shop__product--title {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-body-big);
+    text-transform: uppercase;
+    margin: 0 0 0.9375rem 0;
+    border-bottom: 0.0625rem solid var(--textoprincipal-color); /* 1px -> 0.0625rem */
+    color: var(--textoprincipal-color);
+}
+
+.shop__product--list {
+    list-style: none;
+    padding: 0;
+}
+
+.shop__product--list li {
+    margin: 0 0 0.625rem 0;
+    font-size: var(--font-size-body);
+    cursor: pointer;
+    font-family: 'Josefin Sans Light', serif;
+}
+
+/* ————————————————— Grid de Productos ————————————————— */
+/* Descripción: Listado de cards con redimensionamiento automático. */
+
+.shop__product--grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr)); /* 280px -> 17.5rem */
+    gap: 1.875rem;
+}
+
+.product-card__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0.625rem;
+}
+
+.product-card__price {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-body);
+    font-weight: 900;
+}
+
+.product-card__rating {
+    font-size: 0.8rem;
+    font-weight: bold;
+    background: var(--lilaclaro-color);
+    padding: 0.25rem 0.5rem;
+    border-radius: 1.5625rem;
+}
+/* ————————————————— Card Notification ————————————————— */
+/* Descripción: Notificación emergente al agregar un producto al carrito con animación de entrada/salida. */
+.cart-notification {
+    position: fixed;
+    bottom: 1.875rem;
+    right: 1.875rem;
+    background-color: var(--blancocalido-color);
+    color: var(--textoprincipal-color);
+    padding: 0.9375rem 1.875rem;
+    border-radius: 3.125rem;
+    border: 1px solid var(--textoprincipal-color);
+    font-weight: bold;
+    z-index: 4;
+    animation: slideIn 0.5s ease forwards;
+}
+
+.cart-notification--hide {
+    animation: slideOut 0.5s ease forwards;
+}
+
+/* Animaciones para la notificación de carrito */
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+/* ————————————————— Media Queries ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Responsive Mobile (max-width 768px) */
+@media (max-width: 768px) {
+    /* Descripción: Adaptación a columna única y gestión de filtros móviles. */
+    .shop__layout {
+        grid-template-columns: 1fr;
+    }
+
+    .shop__side {
+        display: none; /* FIX: Ocultar filtros en móvil para priorizar el catálogo */
+    }
+}
+
+/* ———————————————————————————————————————————————————— *\
+  Detalle de Producto
+  Descripción: Estilos para la página de detalle con galería, información y video.
+  Estructura:
+  - .product-detail (Layout y Galería)
+  - .lightbox (Visualizador de imagen)
+  - .product-detail__info (Textos y Selectores)
+  - .product-video (Sección de video)
+  - .video-slider (Slider interactivo)
+  - Responsive
+\* ———————————————————————————————————————————————————— */
+
+/* ————————————————— Sección Detalle de Producto ————————————————— */
+/* Descripción: Layout principal del producto con galería de imágenes y selectores. */
+
+.product-detail {
+    padding: 6.25rem 5%;
+    background-color: var(--lilamuyclaro-color);
+}
+
+.product-detail__container {
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 5rem;
+}
+
+/* ————————————————— Galería de Imágenes ————————————————— */
+/* Descripción: Imagen principal con efecto zoom y miniaturas navegables. */
+
+.product-detail__main-img-wrapper {
+    background: var(--lilamuyclaro-color);
+    border: 0.0625rem solid var(--textoprincipal-color);
+    border-radius: 2.5rem;
+    padding: 3.125rem;
+    display: flex;
+    justify-content: center;
+}
+
+.product-detail__main-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 1.875rem;
+    display: block;
+    opacity: 1;
+    transition: opacity 0.25s ease-in-out, transform 0.3s ease;
+    cursor: zoom-in;
+}
+
+.product-detail__main-img:hover {
+    transform: scale(1.02); /* FIX: Micro-interacción de enfoque */
+}
+
+.product-detail__thumbs {
+    display: flex;
+    gap: 0.9375rem;
+    margin: 1.25rem 0 0 0;
+}
+
+.product-detail__thumb {
+    width: 5rem;
+    height: 5rem;
+    border: 0.125rem solid transparent;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.product-detail__thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+}
+
+.product-detail__thumb--active {
+    border-color: #8fb1b1; /* FIX: Indicador visual de selección */
+    opacity: 0.8;
+}
+
+/* ————————————————— Lightbox ————————————————— */
+/* Descripción: Modal de pantalla completa para visualización detallada. */
+
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none; 
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox__backdrop {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(0.3125rem);
+}
+
+.lightbox__content {
+    position: relative;
+    z-index: 6;
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.lightbox__close {
+    position: absolute;
+    top: -2.5rem;
+    right: 0;
+    color: white;
+    font-size: 2.1875rem;
+    cursor: pointer;
+    line-height: 1;
+}
+
+#lightbox-image {
+    max-width: 100%;
+    max-height: 85vh;
+    border-radius: 0.625rem;
+    box-shadow: 0 0 1.25rem rgba(0,0,0,0.5);
+}
+
+/* ————————————————— Información del Producto ————————————————— */
+/* Descripción: Títulos, precios y controles de compra. */
+
+.product-detail__tag {
+    background: var(--verdeneon-color);
+    padding: 0.3125rem 0.9375rem;
+    border-radius: 3.125rem;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    border: 0.0625rem solid var(--textoprincipal-color);
+}
+
+.product-detail__title {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-h2);
+    margin: 0.9375rem 0;
+}
+
+.product-detail__price {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-h3);
+    font-weight: 900;
+    color: var(--textoprincipal-color);
+}
+
+.product-detail__description {
+    font-family: 'Josefin Sans Light', serif;
+    font-size: var(--font-size-body);
+    line-height: 1.6;
+    color: var(--textosecundario-color);
+    margin: 1.875rem 0;
+}
+
+.product-detail__label {
+    font-family: 'Playfair Display', serif;
+    display: block;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: var(--font-size-body-small);
+    margin: 0 0 0.9375rem 0;
+}
+
+.product-detail__option {
+    margin: 0 0 1.875rem 0;
+}
+
+.product-detail__selector {
+    display: flex;
+    gap: 0.625rem;
+}
+
+.product-detail__quantity-control {
+    display: flex;
+    align-items: center;
+    border: 0.0625rem solid var(--textoprincipal-color);
+    background-color: var(--blancocalido-color);
+    width: fit-content;
+    border-radius: 3.125rem;
+    overflow: hidden;
+}
+
+.product-detail__qty-btn {
+    padding: 0.625rem 1.25rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.product-detail__qty-val {
+    padding: 0 0.625rem;
+    font-weight: 900;
+}
+
+.product-detail__actions {
+    display: flex;
+    gap: 0.9375rem;
+    margin: 0 0 2.5rem 0;
+}
+
+.product-detail__benefits {
+    display: flex;
+    margin: 0 0 1.875rem 0;
+    gap: 0.9375rem;
+    border-top: 0.0625rem solid var(--textosecundario-color);
+    padding-top: 1.875rem;
+}
+
+.product-detail__benefit {
+    align-items: center;
+    gap: 0.625rem;
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: var(--font-size-body-small);
+    font-weight: 600;
+}
+
+/* ————————————————— Slider de Video ————————————————— */
+/* Descripción: Carrusel de videos con efectos de enfoque (Active). */
+
+.product-video {
+    padding: 3.75rem 5%;
+    background-color: var(--lilamuyclaro-color);
+}
+
+.video__title {
+    font-size: var(--font-size-h2);
+    font-family: 'Playfair Display', serif;
+    color: var(--textoprincipal-color);
+    margin: 1.25rem 0 2.5rem;
+    text-align: center;
+}
+
+.video__description {
+    font-family: 'Josefin Sans Light', serif;
+    font-size: var(--font-size-body-big);
+    line-height: 1.6;
+    color: var(--textosecundario-color);
+    margin: 1.25rem 0 2.5rem;
+}
+
+.video-slider {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 2.5rem 0;
+    display: flex;
+    justify-content: center;
+}
+
+.slider-container {
+    display: flex;
+    gap: 1.25rem;
+    padding: 0 1.25rem;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 87.5rem;
+}
+
+.video-card {
+    min-width: 18.75rem;
+    height: 28.125rem;
+    position: relative;
+    border-radius: 0.9375rem;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.4s ease, filter 0.4s ease;
+    filter: brightness(0.7); /* FIX: Oscurece videos no seleccionados */
+    flex-shrink: 0;
+}
+
+.video-card.active {
+    transform: scale(1.1); /* FIX: Destaca el video central */
+    filter: brightness(1);
+    box-shadow: 0 0.625rem 1.875rem rgba(0,0,0,0.2);
+}
+
+.video-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: 0.9375rem;
+    overflow: hidden;
+}
+
+.video-wrapper video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-info {
+    position: absolute;
+    bottom: 1.25rem;
+    left: 1.25rem;
+    color: white;
+    text-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.5);
+}
+
+.video-info h3 {
+    font-size: var(--font-size-body-small);
+    margin: 0;
+}
+
+/* ————————————————— Media Queries ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Responsive - Tablets (969px - 1024px) */
+@media (min-width: 969px) and (max-width: 1024px) {
+    /* Descripción: Ajustes de escala para pantallas medianas. */
+    .video__title {
+        font-size: 2.2rem;
+    }
+
+    .video__description {
+        font-size: 1.1rem;
+    }
+
+    .slider-container {
+        gap: 1.25rem;
+        padding: 0 1.25rem; 
+    }
+
+    .video-card {
+        min-width: 15.625rem;
+        height: 23.75rem;
+    }
+
+    .video-card.active {
+        transform: scale(1.05);
+    }
+}
+
+/* Responsive Mobile (max-width 768px) */
+@media (max-width: 768px) {
+    /* Descripción: Layout de una columna y tamaños reducidos para smartphone. */
+    .product-detail__container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem; 
+    }
+
+    .product-detail__container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .product-detail__main-img-wrapper {
+        padding: 1.875rem;
+    }
+
+    .product-video {
+        padding: 2.5rem 5%;
+    }
+
+    .video__title {
+        font-size: 1.8rem;
+    }
+
+    .video__description {
+        font-size: 1rem;
+        margin: 1.25rem 0 1.875rem;
+    }
+
+    .video-slider {
+        padding: 1.875rem 0;
+        overflow-x: scroll;
+    }
+
+    .slider-container {
+        gap: 1.25rem;
+        padding: 0 0.625rem;
+        justify-content: flex-start;
+    }
+
+    .video-card {
+        min-width: 12.5rem;
+        height: 18.75rem;
+    }
+
+    .video-card.active {
+        transform: scale(1);
+        filter: brightness(1);
+    }
+
+    .video-info {
+        bottom: 0.9375rem;
+        left: 0.9375rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* ———————————————————————————————————————————————————— *\
+  Página de Carrito
+  - .cart (Layout General)
+  - .cart-item (Componente de Producto)
+  - .cart-item__quantity (Controles)
+  - .cart-summary (Resumen de pedido)
+  - Responsive
+\* ———————————————————————————————————————————————————— */
+
+/* ————————————————— Container Principal ————————————————— */
+/* Descripción: Fondo general y espaciado del área del carrito. */
+
+.cart {
+    padding: 3.75rem 5%;
+    background-color: #fcf8ff;
+    min-height: 100vh;
+    font-family: 'Playfair Display', serif;
+}
+
+.cart__container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.cart__title {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-h2);
+    margin: 0 0 2.5rem 0;
+}
+
+.cart__title span {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body-big);
+    color: var(--textoprincipal-color);
+}
+
+.cart__layout {
+    display: grid;
+    grid-template-columns: 1fr 21.875rem;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+/* ————————————————— Item del Carrito ————————————————— */
+/* Descripción: Fila de producto individual con imagen y metadatos. */
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 6.25rem 1fr auto auto;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.25rem 0;
+    border-bottom: 0.0313rem solid var(--textosecundario-color);
+}
+
+.cart-item__image-wrapper {
+    width: 6.25rem;
+    height: 6.25rem;
+    background: var(--blancocalido-color);
+    border-radius: 0.9375rem;
+    border: 0.0625rem solid var(--textoprincipal-color);
+    overflow: hidden;
+    object-fit: cover;
+    display: block;
+}
+
+.cart-item__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cart-item__name {
+    font-size: var(--font-size-body-big);
+    font-weight: 700;
+}
+
+.cart-item__meta {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body);
+    color: var(--textosecundario-color);
+    margin: 0.3125rem 0 0.625rem;
+}
+
+.cart-item__remove {
+    background: none;
+    border: none;
+    text-decoration: underline;
+    font-size: var(--font-size-body-small);
+    cursor: pointer;
+    font-family: 'Josefin Sans', sans-serif;
+    color: var(--textoprincipal-color);
+    padding: 0;
+}
+
+/* ————————————————— Control de Cantidad ————————————————— */
+/* Descripción: Botonera circular para sumar o restar unidades. */
+
+.cart-item__quantity {
+    display: flex;
+    align-items: center;
+    border: 0.0625rem solid var(--textoprincipal-color);
+    border-radius: 3.125rem;
+    padding: 0.3125rem;
+    background: var(--blancocalido-color);
+}
+
+.cart-item__qty-btn {
+    background: none;
+    border: none;
+    width: 1.875rem;
+    height: 1.875rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.cart-item__qty-num {
+    padding: 0 0.9375rem;
+    font-weight: 700;
+}
+
+.cart-item__price {
+    font-weight: 900;
+    font-size: var(--font-size-body);
+    min-width: 5rem;
+    text-align: right;
+}
+
+/* ————————————————— Resumen del Carrito ————————————————— */
+/* Descripción: Tarjeta lateral fija con totales y checkout. */
+
+.cart-summary__card {
+    background: var(--blanco-color);
+    border: 0.0625rem solid var(--textoprincipal-color);
+    border-radius: 1.875rem;
+    padding: 1.875rem;
+    position: sticky;
+    top: 6.25rem;
+}
+
+.cart-summary__title {
+    font-size: var(--font-size-body-big);
+    margin: 0 0 1.5625rem 0; /* 25px -> 1.5625rem */
+}
+
+.cart-summary__row {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 0 0.9375rem 0;
+    color: var(--textosecundario-color);
+    font-size: var(--font-size-body);
+}
+
+.cart-summary__free {
+    color: var(--modaro-color);
+    font-family: 'Playfair Display', sans-serif;
+    font-weight: bold;
+}
+
+.cart-summary__total {
+    display: flex;
+    justify-content: space-between;
+    margin: 0.625rem;
+    padding: 1.25rem 0 0 0;
+    border-top: 0.0625rem solid var(--textosecundario-color);
+    font-weight: 900;
+    font-size: var(--font-size-body-big);
+}
+
+.cart-summary__continue {
+    display: block;
+    text-align: center;
+    margin: 1.25rem 0 0 0;
+    color: var(--textoprincipal-color);
+    text-decoration: none;
+    font-size: var(--font-size-body-small);
+}
+
+/* ————————————————— Media Queries ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Responsive Mobile (max-width 768px) */
+@media (max-width: 768px) {
+    /* Descripción: Ajustes para tablets y móviles, simplificando el grid. */
+    .cart__layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        grid-template-columns: 80px 1fr;
+        grid-template-areas:
+            "img details"
+            "img qty"
+            "price price"; /* BUG: Asegurar que el contenedor padre soporte grid-areas si se usan */
+    }
+
+    .cart-summary {
+        order: -1; /* FIX: Muestra el resumen arriba en móviles para facilitar el pago */
+    }
+}
+
+/* ———————————————————————————————————————————————————— *\
+  Páginas de Cuenta, Registro, Login y Contacto/Ubicación
+  - .form__container (Layout principal)
+  - .form__card (Grid de dos columnas)
+  - .form__visual (Paneles de imagen)
+  - .form__wrapper (Lógica de formulario)
+  - .form__map (Información adicional)
+  - Responsive
+\* ———————————————————————————————————————————————————— */
+
+/* ————————————————— Container Principal ————————————————— */
+/* Descripción: Fondo y centrado absoluto del módulo de acceso. */
+
+.form__container {
+    min-height: 120vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--lilamuyclaro-color);
+    padding: 1.25rem;
+}
+
+.form__card {
+    background-color: var(--blanco-color);
+    width: 100%;
+    max-width: 68.75rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 2.5rem;
+    border: 0.0625rem solid var(--textoprincipal-color);
+    overflow: hidden;
+}
+
+/* ————————————————— Paneles Visuales ————————————————— */
+/* Descripción: Gestión de imágenes de fondo para Login y Signup. */
+
+.form__visual--singup {
+    background-image: url('..//images/banner-registro.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.form__visual--login {
+    background-image: url('..//images/banner-cuenta.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.form__layer {
+    height: 100%;
+    display: flex;
+    align-items: flex-end; /* FIX: Posiciona el badge promocional en la base */
+    padding: 2.5rem;
+}
+
+.form__promo-text {
+    color: var(--textoprincipal-color);
+    font-size: var(--font-size-body-big);
+    font-family: serif;
+    background: var(--modaro-color);
+    padding: 1.25rem;
+    border: 0.0625rem solid var(--textoprincipal-color);
+    border-radius: 1.875rem;
+}
+
+/* ————————————————— Panel Formulario ————————————————— */
+/* Descripción: Estructura de campos, etiquetas y validaciones visuales. */
+
+.form__wrapper {
+    width: 100%;
+    max-width: 31.25rem;
+    margin: 0 auto;
+    padding: 1.25rem;
+}
+
+.form__title {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-h2);
+    margin: 0 0 0.625rem 0;
+}
+
+.form__text {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body);
+    color: var(--textoprincipal-color);
+    margin: 0 0 0.625rem 0;
+}
+
+.form__subtitle,
+.form__label,
+.form__link,
+.form__secure,
+.form__input,
+.form__checkbox-label,
+.form__input--textarea {
+    font-family: 'Josefin Sans Light', sans-serif;
+}
+
+.form__subtitle {
+    margin: 0 0 1.875rem 0;
+    color: var(--textosecundario-color);
+}
+
+.form__link {
+    color: var(--textoprincipal-color);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.form__field {
+    margin: 0 0 1.25rem 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.form__label {
+    font-size: var(--font-size-body-small);
+    font-weight: bold;
+    margin: 0 0 0.5rem 0;
+    text-transform: uppercase;
+}
+
+.form__input {
+    padding: 0.75rem 1.25rem;
+    border: 0.0625rem solid var(--textoprincipal-color);
+    border-radius: 1.875rem;
+    font-size: var(--font-size-body-small);
+    outline: none;
+    transition: border 0.2s;
+}
+
+.form__input:focus {
+    border: 0.125rem solid var(--modaro-color); /* FIX: Refuerzo visual en foco */
+}
+
+.form__checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    margin: 0 0 1.875rem 0;
+}
+
+.form__checkbox-label {
+    font-size: var(--font-size-body-small);
+    color: var(--textoprincipal-color);
+}
+
+.form__secure {
+    margin: 1.875rem 0 0 0;
+    font-size: var(--font-size-body-small);
+    color: var(--textosecundario-color);
+    text-align: center;
+}
+
+/* ————————————————— Mapa ————————————————— */
+/* Descripción: Información adicional sobre seguridad y ubicación, con estilo discreto para no competir con el formulario. */
+
+.form__map {
+    margin: 1.875rem 0 0 0;
+}
+
+/* ————————————————— Media Queries ————————————————— */
+/* Descripción: Adaptación del layout de formulario para dispositivos móviles y tablets, con reordenamiento de contenido y ajustes de tamaño. */
+/* Responsive - Tablets (968px - 1130px) */
+@media (min-width: 968px) and (max-width: 1130px) {
+    /* Form Container */
+    .form__container {
+        min-height: 110vh;
+        padding: 1.25rem;
+    }
+
+    .form__card {
+        grid-template-columns: 1fr 1fr;
+        max-width: 100%;
+    }
+
+    .form__wrapper {
+        padding: 3.125rem 2.5rem;
+    }
+
+    .form__title {
+        font-size: var(--font-size-h3);
+    }
+
+    .form__text {
+        font-size: var(--font-size-body);
+    }
+
+    .form__input {
+        padding: 0.75rem 1.25rem;
+        font-size: var(--font-size-body-small);
+    }
+
+    .form__layer {
+        padding: 1.875rem;
+    }
+
+    .form__promo-text {
+        font-size: var(--font-size-body);
+    }
+}
+
+/* Responsive - Mobile (max-width: 967px) */
+@media (max-width: 967px) {
+    /* Form Container */
+    .form__container {
+        min-height: auto;
+        padding: 1.25rem 0.625rem;
+    }
+
+    .form__card {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+        border-radius: 1.875rem;
+    }
+
+    .form__visual--singup,
+    .form__visual--login {
+        display: none;
+    }
+
+    .form__wrapper {
+        padding: 1.25rem;
+    }
+
+    .form__map iframe {
+        width: 100%;
+        height: 12.50rem;
+    }
+
+    .form__title {
+        font-size: var(--font-size-h3);
+    }
+
+    .form__text {
+        font-size: var(--font-size-body-small);
+    }
+
+    .form__input {
+        padding: 0.625rem 1rem;
+        font-size: var(--font-size-body-small);
+    }
+
+    .form__field {
+        margin: 0 0 1rem 0;
+    }
+
+    .form__secure {
+        font-size: var(--font-size-body-small);
+        text-align: center;
+    }
+}
+/* ———————————————————————————————————————————————————— *\
+  Páginas de (FAQ y Términos)
+  Descripción: Estilos para las páginas de preguntas frecuentes y condiciones legales.
+  Estructura:
+  - .banner (Hero de sección)
+  - .questions / .conditions (Contenedores base)
+  - .questions__item (Sistema de acordeón)
+  - Responsive
+\* ———————————————————————————————————————————————————— */
+
+/* ————————————————— Banner de Sección ————————————————— */
+/* Descripción: Cabecera de alto impacto para títulos de soporte. */
+
+.banner {
+    background-color: var(--modaro-color);
+    height: 25rem;
+    display: flex;
+    flex-direction: column; /* FIX: Alineación correcta para título y texto */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.25rem;
+}
+
+.banner__title {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-h1);
+    color: var(--blancocalido-color);
+}
+
+.banner__text {
+    font-family: 'Josefin Sans Light', serif;
+    font-size: var(--font-size-body);
+    color: var(--blancocalido-color);
+    margin: 1.25rem 0 0 0;
+}
+
+/* ————————————————— Contenedores de Tarjeta ————————————————— */
+/* Descripción: Wrappers que crean el efecto de tarjeta sobre el fondo claro. */
+
+.questions__container,
+.conditions__container {
+    padding: 3.75rem 10%;
+    background-color: var(--lilamuyclaro-color);
+    margin: 0 auto;
+}
+
+.questions__card,
+.conditions__card {
+    background-color: var(--blanco-color);
+    border-radius: 2.5rem;
+    border: 0.0625rem solid var(--textoprincipal-color);
+    padding: 3.125rem;
+}
+
+.questions__layer,
+.conditions__layer {
+    text-align: center;
+    padding: 1.25rem;
+    margin: 1.25rem;
+}
+
+.questions__layer-title,
+.conditions__layer-title {
+    font-size: var(--font-size-h2);
+    font-family: 'Playfair Display', serif;
+    color: var(--textoprincipal-color);
+}
+
+/* ————————————————— Contenido y Tipografía ————————————————— */
+/* Descripción: Estilos para bloques de texto, listas y descripciones legales. */
+
+.questions__content .conditions__content {
+    margin: 2.5rem 0;
+}
+
+.questions__title, 
+.conditions__title, 
+.conditions__item--title {
+    font-family: 'Playfair Display', serif;
+    font-size: var(--font-size-body-big);
+    color: var(--textoprincipal-color);
+}
+
+.questions__description,
+.conditions__item--description {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body);
+    color: var(--textoprincipal-color);
+    margin: 1.25rem 0 1.875rem;
+}
+
+.conditions__item--list {
+    padding: 0 1.25rem;
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body);
+    color: var(--textoprincipal-color);
+    margin: 1.25rem 0;
+}
+
+/* ————————————————— Sistema de Acordeón (FAQ) ————————————————— */
+/* Descripción: Items interactivos que se expanden al activarse. */
+
+.questions__item {
+    border-bottom: 0.0625rem solid var(--textosecundario-color);
+    padding: 1.25rem 0;
+}
+
+.questions__item--title {
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 1.2rem;
+    cursor: pointer;
+    position: relative;
+    padding-right: 1.25rem;
+}
+
+.questions__item--title::after {
+    content: "✦"; /* FIX: Icono decorativo para el desplegable */
+    position: absolute;
+    right: 0;
+}
+
+.questions__item--content {
+    font-family: 'Josefin Sans Light', sans-serif;
+    font-size: var(--font-size-body);
+    color: var(--textosecundario-color);
+    max-height: 0;
+    overflow: hidden; /* BUG: Evita que el texto se vea antes de expandir */
+    transition: max-height 0.4s ease;
+    margin: 0.625rem 0 0 0;
+}
+
+.questions__item.active .questions__item--content {
+    max-height: 12.5rem; /* 200px -> 12.5rem */
+}
+
+.questions__item.active .questions__item--content::after {
+    content: "-"; /* FIX: Cambio de estado visual */
+}
+
+.questions__item--link {
+    color: var(--textoprincipal-color);
+    text-decoration: underline;
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 0.9rem;
+    margin: 0.625rem 0 0 0;
+    display: inline-block;
+}
+
+/* ————————————————— Media Queries ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Responsive - Mobile 768px */
+@media (max-width: 768px) {
+    /* Descripción: Reducción de márgenes laterales para pantallas móviles. */
+    .questions__container,
+    .conditions__container {
+        padding: 2.5rem 1.25rem;
+    }
+
+    .questions__card,
+    .conditions__card {
+        padding: 1.875rem 1.25rem;
+        border-radius: 25px; /* FIX: Bordes más suaves en móvil */
+    }
+}
+
+/* ———————————————————————————————————————————————————— *\
+    Página de Pago (Checkout)
+    Descripción: Diseño de la pasarela de pago con tarjeta interactiva y formulario de datos.
+    Estructura:
+    - .checkout-container (Layout centrado)
+    - .credit-card (Visualización interactiva de tarjeta)
+    - .card-form (Formulario de datos de pago)
+    - Responsive
+\* ———————————————————————————————————————————————————— */
+
+/* ————————————————— Contenedor Principal ————————————————— */
+/* Descripción: Layout que gestiona el centrado vertical y el fondo de la pasarela. */
+
+.checkout-container {
+        height: 110vh;
+        background: var(--lilamuyclaro-color);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+}
+
+/* ————————————————— Tarjeta de Crédito (Visual) ————————————————— */
+/* Descripción: Representación gráfica de la tarjeta con efecto Flip (Giro). */
+
+.credit-card {
+        margin: 0 0 -10rem 0; /* (FIX: Superposición sobre el formulario) */
+        position: relative;
+        height: 15.625rem;
+        width: 25rem;
+}
+
+.credit-card__front,
+.credit-card__back {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        height: 100%; 
+        width: 100%;
+        background: linear-gradient(45deg, #9040d8, #765ae0);
+        border-radius: 3.125rem;
+        backface-visibility: hidden; /* FIX: Oculta la cara trasera al girar */
+        box-shadow: 0 0.625rem 1.25rem rgba(0,0,0,.3);
+        transition: transform .4s ease-in-out;
+}
+
+.credit-card__front {
+        padding: 1.25rem;
+        transform: perspective(62.5rem) rotateY(0deg);
+}
+
+.credit-card__back {
+        padding: 0.625rem 0;
+        text-align: right;
+        transform: perspective(62.5rem) rotateY(180deg);
+}
+
+/* Detalles internos de la tarjeta */
+.credit-card__empty-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 5rem;
+}
+
+.credit-card__number {
+        font-size: var(--font-size-body);
+        font-family: 'Josefin Sans Light', serif;
+        color: var(--blanco-color);
+        padding: 1.25rem 0;
+}
+
+.credit-card__info-row {
+        display: flex;
+}
+
+.credit-card__info-box:nth-child(1) {
+        margin: 0 auto 0 0;
+}
+
+.credit-card__info-box {
+        font-size: var(--font-size-body);
+        color: var(--blanco-color);
+        font-family: 'Josefin Sans Light', serif;
+        line-height: 1.2;
+}
+
+.credit-card__stripe {
+        height: 2.5rem;
+        margin-top: 1.25rem;
+}
+
+.credit-card__cvv-section {
+        padding: 0 1.25rem;
+}
+
+.credit-card__cvv-display {
+        height: 3.125rem;
+        background: var(--blanco-color);
+        color: var(--texto-secundario-color);
+        margin: 0.3125rem 0 0 0;
+        padding: 1.25rem;
+        border-radius: 1.875rem;
+        width: 100%;
+}
+
+/* ————————————————— Formulario de Pago ————————————————— */
+/* Descripción: Card blanca que contiene los inputs de la pasarela. */
+
+.card-form {
+        background: var(--blanco-color);
+        box-shadow: 0 0.625rem 0.9375rem rgba(0,0,0,.1);
+        width: 28.125rem;
+        border-radius: 3.125rem;
+        border: 0.0625rem solid var(--textoprincipal-color);
+        padding: 10rem 2.5rem 5rem 2.5rem; /* Espaciado superior para la tarjeta */
+}
+
+.card-form__field {
+        margin: 1.25rem 0 0 0;
+}
+
+.card-form__label {
+        display: block;
+        color: var(--textoprincipal-color);
+        font-family: 'Josefin Sans Light', serif;
+        font-size: var(--font-size-body-small);
+        font-weight: bold;
+        text-transform: uppercase;
+        margin: 0.3125rem;
+}
+
+.card-form__input,
+.card-form__input-number,
+.card-form__input-holder,
+.card-form__input-cvv,
+.card-form__select-month,
+.card-form__select-year {
+        margin: 0.3125rem 0 0 0;
+        width: 100%;
+        padding: 0.75rem 1.25rem;
+        border: 0.0625rem solid var(--textoprincipal-color);
+        border-radius: 1.875rem;
+        font-size: var(--font-size-body);
+        outline: none;
+        transition: border 0.2s;
+        font-family: 'Josefin Sans Light', serif;
+}
+
+.card-form__input:focus {
+        border: 0.125rem solid var(--modaro-color);
+}
+
+.card-form__row {
+        display: flex;
+        gap: 0.625rem;
+}
+
+.card-form__row .card-form__field {
+        flex: 1 1 9.375rem;
+}
+
+.card-form__submit-btn {
+        display: block;
+        width: 100%;
+        margin: 1.25rem 0 0 0;
+        font-size: 1.125rem;
+        cursor: pointer;
+        padding: 0.75rem 1.875rem;
+        background-color: var(--blancocalido-color);
+        border: var(--ctaprincipal-color) solid 0.0938rem;
+        color: var(--ctaprincipal-color);
+        font-family: 'Josefin Sans', sans-serif;
+        border-radius: 3.125rem;
+        text-align: center;
+        text-decoration: none;
+        text-transform: uppercase;
+        transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.card-form__submit-btn:hover {
+        background-color: var(--ctaprincipal-color);
+        color: var(--blancocalido-color);
+        transform: translateY(-0.125rem);
+}
+
+/* ————————————————— Media Queries (Checkout) ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Responsive - Tablets / Mobile (677px - 968px) */
+@media (min-width: 677px) and (max-width: 968px){
+        /* Descripción: Ajustes menores de escala para tablets grandes. */
+        .checkout-container {
+                height: 105vh;
+                padding: 1.25rem;
+        }
+
+        .credit-card {
+                margin: 0 0 -8rem 0;
+                height: 13.75rem;
+                width: 22rem;
+        }
+
+        .card-form {
+                width: 25rem;
+                padding: 9rem 2.5rem 3.75rem 2.5rem;
+        }
+
+        .credit-card__number {
+                font-size: var(--font-size-body-big);
+        }
+
+        .credit-card__info-box {
+                font-size: var(--font-size-body-small);
+        }
+}
+
+/* Responsive - Mobile 676px */
+@media (max-width: 676px) {
+        /* Descripción: Adaptación del layout para tablets medianos y grandes. */
+        .checkout-container {
+                height: 100vh;
+                padding: 1.25rem;
+        }
+
+        .credit-card {
+                margin: 0 0 -6.25rem 0;
+                height: 12.5rem;
+                width: 20rem;
+        }
+
+        .credit-card__number {
+                font-size: 1.125rem;
+                padding: 1rem 0;
+        }
+
+        .credit-card__info-box,
+        .credit-card__cvv-section .credit-card__label {
+                font-size: var(--font-size-body-small);
+        }
+
+        .card-form {
+                width: 100%;
+                max-width: 22rem;
+                padding: 8rem 1.875rem 3.125rem 1.875rem;
+        }
+
+        .card-form__label {
+                font-size: 0.875rem;
+        }
+
+        .card-form__input,
+        .card-form__input-number,
+        .card-form__input-holder,
+        .card-form__input-cvv,
+        .card-form__select-month,
+        .card-form__select-year {
+                padding: 0.625rem 1rem;
+                font-size: var(--font-size-body-small);
+        }
+
+        .card-form__submit-btn {
+                font-size: 1rem;
+                padding: 0.625rem 1.5rem;
+        }
+}
+
+/* ———————————————————————————————————————————————————— *\
+  Página de Recibo (Invoice)
+  Descripción: Diseño de la página de confirmación de compra con detalles del pedido y mensaje de agradecimiento.
+  Estructura:
+  - .invoice-container (Layout de fondo)
+  - .invoice (Tarjeta de recibo)
+  - .invoice__table (Detalle de productos)
+  - .invoice__cta (Acciones finales)
+\* ———————————————————————————————————————————————————— */
+
+/* ————————————————— Bloque Principal ————————————————— */
+/* Descripción: Contenedor que centra el recibo en pantalla completa. */
+
+.invoice-container {
+    height: 100vh;
+    background: var(--lilamuyclaro-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.invoice {
+    background-color: var(--blanco-color);
+    width: 25rem;
+    padding: 1.875rem;
+    border-radius: 1.875rem;
+    box-shadow: 0 0.625rem 1.875rem rgba(0, 0, 0, 0.1);
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+/* ————————————————— Cabecera de Factura ————————————————— */
+/* Descripción: Logo y número de orden centrado. */
+
+.invoice__header {
+    margin: 0 0 1.25rem 0;
+    justify-items: center;
+}
+
+.invoice__logo {
+    width: 9.375rem;
+    display: block;
+    margin: 0 0 0.625rem 0;
+}
+
+.invoice__number {
+    color: var(--texto-secundario-color);
+    font-size: var(--font-size-body-big);
+    margin: 0;
+}
+
+/* ————————————————— Detalle de Compra ————————————————— */
+/* Descripción: Tabla minimalista con los items y el total final. */
+
+.invoice__table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 1.25rem 0;
+}
+
+.invoice__th {
+    text-align: left;
+    color: var(--texto-secundario-color);
+    font-size: var(--font-size-body-small);
+    text-transform: uppercase;
+    border-bottom: 0.0625rem solid var(--textoprincipal-color); /* 1px -> 0.0625rem */
+    padding: 0.625rem 0;
+}
+
+.invoice__td {
+    padding: 0.625rem 0;
+    color: var(--texto-secundario-color);
+    font-size: var(--font-size-body-small);
+    border-bottom: 0.0625rem solid var(--textoprincipal-color);
+}
+
+/* Alineaciones específicas */
+.invoice__th--right,
+.invoice__td--right {
+    text-align: right;
+}
+
+/* Fila de Total */
+.invoice__row--total .invoice__td {
+    border-top: 0.0625rem solid var(--textoprincipal-color);
+    border-bottom: none;
+    padding-top: 0.9375rem;
+    font-size: var(--font-size-body-small);
+    color: var(--textoprincipal-color);
+    font-weight: bold; /* FIX: Resalte para el monto final */
+}
+
+/* ————————————————— Llamada a la Acción ————————————————— */
+/* Descripción: Mensajes de agradecimiento o instrucciones post-compra. */
+
+.invoice__cta {
+    text-align: center;
+    margin: 1.875rem 0 0 0;
+    padding: 0.9375rem;
+}
+
+.invoice__cta-text {
+    font-size: var(--font-size-body-small);
+    margin: 0 0 0.9375rem 0;
+    color: var(--texto-secundario-color);
+}
+
+/* ————————————————— Media Queries ————————————————— */
+/* Descripción: Estilos para diferentes tamaños de pantalla. */
+/* Responsive - Mobile 768px */
+@media (max-width: 768px) {
+    /* Descripción: Ajuste de ancho para dispositivos móviles. */
+    .invoice {
+        width: 90%; /* FIX: Asegura que el recibo no se corte en pantallas pequeñas */
+        padding: 1.25rem; 
+    }
+
+    .invoice__logo {
+        width: 7.5rem;
+    }
+}

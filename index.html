@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Thera</title>
+    <link rel='icon' href='images/logo.svg' type='image/x-icon'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' href='css/main.css'>
+    <script src='js/main.js' defer></script>
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Thera ">
+    <meta name="description" content="Helados de yogurt griego artesanales.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://metatags.io/">
+    <meta property="og:title" content="Thera ">
+    <meta property="og:description" content="Helados de yogurt griego artesanales.">
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://metatags.io/">
+    <meta property="twitter:title" content="Thera ">
+    <meta property="twitter:description" content="Helados de yogurt griego artesanales.">
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- Meta Tags Generated with https://metatags.io -->
+</head>
+
+<!-- Descripción: Este archivo HTML contiene la página principal del sitio web.
+Estructura general:
+- Encabezado
+- Barra de navegación
+- Anuncio promocional
+- Sección principal con bloques de contenido
+- Sección "Nosotros"
+- Sección de sabores destacados
+- Sección de beneficios del helado de yogurt
+- Sección de suscripción al newsletter
+- Pie de página -->
+
+<body>
+    <!-- Sección de Menu Hamburguesa y Menu Desktop
+    Descripción: Esta sección contiene el menú de navegación del sitio web, que incluye un menú hamburguesa para dispositivos móviles y un menú de escritorio para pantallas más grandes. -->
+    <header class="header">
+        <!-- Sección de Menu Hamburguesa y Menu Desktop, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <nav class="header__nav">
+            <!-- Sección de Menu Hamburguesa -->
+            <input type="checkbox" id="menu-toggle" class="header__menu-checkbox">
+            <label for="menu-toggle" class="header__menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Sección de Menu Desktop, cuenta con inicio, tienda y registro, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="index.html" title="Inicio"
+                        class="header__nav--link active">INICIO</a></li>
+                <li class="header__nav--item"><a href="tienda.html" title="Tienda" class="header__nav--link">TIENDA</a>
+                </li>
+                <li class="header__nav--item"><a href="registrate.html" title="Regístrate"
+                        class="header__nav--link">REGÍSTRATE</a></li>
+            </ul>
+
+            <!-- Sección de Logo, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <a href="index.html" title="Thera" class="header__nav--logo">
+                <picture>
+                    <source srcset="images/logo-blanco.webp" type="image/webp">
+                    <source srcset="images/logo-blanco.png" type="image/png">
+                    <img src="images/logo-blanco.png" alt="Logo Thera" title="Logo Thera" loading="lazy"
+                        aria-label="Logo Thera">
+                </picture>
+            </a>
+
+            <!-- Sección de búsqueda, cuenta y carrito, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="cuenta.html" title="Cuenta" class="header__nav--link">CUENTA</a>
+                </li>
+                <!-- Sección de Carrito -->
+                <li class="header__nav--item"><a href="carrito.html" title="Carrito"
+                        class="header__nav--link cart-container">
+                        CARRITO<span class="cart-badge">0</span></a></li>
+                <li class="header__nav--item">
+                    <!-- Sección de Búsqueda -->
+                    <form action="#" method="post" class="header__nav--search">
+                        <input type="text" placeholder="BUSCAR..." id="buscador" name="buscador" class="search-input">
+                        <button type="submit" title="Buscar" class="search-button">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Sección de Anuncio Promocional, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="header--advert">
+            <div class="header__advert--content">
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección de banner principal
+        Descripción: En esta sección tenemos dos bloques de los productos destacados -->
+        <section class="hero">
+            <!-- Contenido del bloque, se repite para crear un efecto de scroll infinito -->
+            <div class="hero__dual-block hero__dual-block--morado">
+                <div class="hero__dual-block-container">
+                    <div class="hero__dual-block-content">
+                        <h1 class="hero__dual-block-title">Helado de Yogurt</h1>
+                        <p class="hero__dual-block-description">Texturas suaves y sabores artesanales que te
+                            transportarán. Ingredientes 100% naturales.</p>
+                        <a href="tienda.html" title="Ver más" class="button">Ver más</a>
+                    </div>
+                    <picture class="hero__dual-block-image-wrapper">
+                        <source srcset="images/cono-helado-thera.webp" type="image/webp">
+                        <source srcset="images/cono-helado-thera.png" type="image/png">
+                        <img src="images/cono-helado-thera.webp" alt="Cono de helado de fresa completo" loading="lazy"
+                            class="hero__dual-block-image" rel="preload" fetchpriority="high">
+                    </picture>
+                </div>
+            </div>
+
+            <!-- Contenido del bloque, se repite para crear un efecto de scroll infinito -->
+            <div class="hero__dual-block hero__dual-block--lavanda">
+                <div class="hero__dual-block-container">
+                    <div class="hero__dual-block-content">
+                        <h2 class="hero__dual-block-title">Novedades heladas</h2>
+                        <p class="hero__dual-block-description">Una explosión de sabor en cada bocado. Perfectas para
+                            disfrutar en cualquier momento del día.</p>
+                        <a href="tienda.html" title="Descubre más" class="button">Descubre más</a>
+                    </div>
+                    <picture class="hero__dual-block-image-wrapper">
+                        <source srcset="images/helados-thera.webp" type="image/webp">
+                        <source srcset="images/helados-thera.png" type="image/png">
+                        <img src="images/helados-thera.webp" alt="Torre de envases de helado coloridos" loading="lazy"
+                            class="hero__dual-block-image" rel="preload" fetchpriority="high">
+                    </picture>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección "Nosotros" 
+        Descripción: En esta sección se presenta la historia de la marca, los valores y lo que diferencia a Thera de otras marcas de helado de yogurt. -->
+        <section class="about">
+            <div class="about__container">
+                <div class="about__content">
+                    <h2 class="about__title"> La esencia detrás de <span class="about__tag">&nbsp;THERA&nbsp;</span>
+                    </h2>
+                    <p class="about__text">En THERA, creemos que el helado de yogurt no es solo un postre, sino una
+                        experiencia. Nuestros helados están hechos con ingredientes naturales, sin aditivos ni
+                        conservantes, para ofrecerte un sabor auténtico y una textura cremosa que te hará volver por
+                        más.</p>
+                    <p class="about__text"> Además, nos enorgullece ofrecer una amplia variedad de sabores, desde los
+                        clásicos hasta los más innovadores, para satisfacer todos los gustos y preferencias. Ya sea que
+                        busques algo refrescante, dulce o exótico, en THERA tenemos el helado de yogurt perfecto para
+                        ti.</p>
+
+                    <!-- Sección "Valores" 
+                    Descripción: En esta sección se destacan los ingredientes que no se utilizan en la elaboración de los helados de Thera, resaltando el compromiso de la marca con la calidad y la salud. -->
+                    <div class="values__container">
+                        <div class="values__info">
+                            <h2 class="values__title">lo que dejamos <span class="about__tag">&nbsp;out&nbsp;</span>
+                            </h2>
+                            <p class="values__description">Porque en <strong>Thera</strong> creemos que un helado
+                                delicioso no necesita ingredientes artificiales.</p>
+                        </div>
+
+                        <!-- Contenido del bloque, se repite para crear un efecto de scroll infinito -->
+                        <div class="values__list-wrapper">
+                            <ul class="values__list">
+                                <li class="values__item">Azúcares añadidos</li>
+                                <li class="values__item">Conservantes</li>
+                                <li class="values__item">Colorantes artificiales</li>
+                                <li class="values__item">Grasas trans</li>
+                                <li class="values__item">Saborizantes químicos</li>
+                                <li class="values__item">Lácteos procesados</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección "Sabores Destacados" 
+        Descripción: En esta sección se muestran los sabores más populares y destacados de la marca. -->
+        <section class="product-gallery">
+            <div class="product-gallery__header">
+                <h2 class="product-gallery__title">Nuestras Creaciones</h2>
+                <p class="product-gallery__text">Cada uno de nuestros helados es elaborado con ingredientes premium
+                    seleccionados cuidadosamente para garantizar sabor y calidad. Desde sabores clásicos hasta
+                    combinaciones
+                    innovadoras, todos comparten nuestra pasión por la excelencia y la tradición mediterránea. Cada
+                    sabor es una
+                    obra de arte hecha a mano.</p>
+            </div>
+
+            <!-- Sección productos destacados -->
+            <div class="product-gallery__grid">
+                <!-- Contenido de imagen de productos destacados -->
+                <article class="product-card product-card--efect">
+                    <a href="tienda.html" title="Ver más" class="product-card__link">
+                        <picture class="product-card__image-box">
+                            <source srcset="images/best-pistacchio.webp" type="image/webp">
+                            <source srcset="images/best-pistacchio.png" type="image/png">
+                            <img src="images/best-pistacchio.webp" alt="Helado de Pistacho" loading="lazy"
+                                class="product-card__img">
+                        </picture>
+                    </a>
+                    <!-- Contenido de productos destacados -->
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">PISTACCHIO</h3>
+                        <p class="product-card__text">Notas de frutos secos y sal marina.</p>
+                        <div class="product-card__labels">
+                            <span class="product-card__tag">Sin Gluten</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Contenido de imagen de productos destacados -->
+                <article class="product-card product-card--efect">
+                    <a href="tienda.html" title="Ver más" class="product-card__link">
+                        <picture class="product-card__image-box">
+                            <source srcset="images/best-mirtilli-selvatici.webp" type="image/webp">
+                            <source srcset="images/best-mirtilli-selvatici.png" type="image/png">
+                            <img src="images/best-mirtilli-selvatici.webp" alt="Helado de Mirtilli Selvatici"
+                                loading="lazy" class="product-card__img">
+                        </picture>
+                    </a>
+                    <!-- Contenido de productos destacados -->
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">MIRTILLI SELVATICI</h3>
+                        <p class="product-card__text">Arándanos frescos y yogurt puro.</p>
+                        <div class="product-card__labels">
+                            <span class="product-card__tag">Antioxidante</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Contenido de imagen de productos destacados -->
+                <article class="product-card product-card--efect">
+                    <a href="tienda.html" title="Ver más" class="product-card__link">
+                        <picture class="product-card__image-box">
+                            <source srcset="images/best-espresso-napolitano.webp" type="image/webp">
+                            <source srcset="images/best-espresso-napolitano.png" type="image/png">
+                            <img src="images/best-espresso-napolitano.webp" alt="Helado de Espresso Napolitano"
+                                loading="lazy" class="product-card__img">
+                        </picture>
+                    </a>
+                    <!-- Contenido de productos destacados -->
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">ESPRESSO NAPOLITANO</h3>
+                        <p class="product-card__text">Notas de café y caramelo.</p>
+                        <div class="product-card__labels">
+                            <span class="product-card__tag">Favorito</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección "Beneficios del Helado de Yogurt" 
+        Descripción: En esta sección se destacan los beneficios de consumir helado de yogurt, como su elaboración artesanal, su riqueza nutricional, la frescura de sus ingredientes y la variedad de sabores que ofrece. -->
+        <section class="benefits">
+            <div class="benefits__card">
+                <div class="benefits__empty"></div>
+                <!-- Contenido de beneficios del helado de yogurt -->
+                <div class="benefits__content">
+                    <h2 class="benefits__title">descubre los beneficios del helado de <span
+                            class="about__tag">&nbsp;yogurt&nbsp;</span>.</h2>
+                    <p class="benefits__subtitle">Más que un postre, es una experiencia que combina tradición, sabor y
+                        salud en cada cucharada.</p>
+
+                    <!-- Contenido de beneficios del helado de yogurt -->
+                    <div class="benefits__list">
+                        <div class="benefit__item">
+                            <div class="benefits__icon">✦</div>
+                            <div class="benefits__text">Elaboración <strong>Artesanal</strong>.</div>
+                        </div>
+
+                        <!-- Contenido de beneficios del helado de yogurt -->
+                        <div class="benefit__item">
+                            <div class="benefits__icon">✦</div>
+                            <div class="benefits__text">Riqueza <strong>Nutricional</strong>.</div>
+                        </div>
+
+                        <!-- Contenido de beneficios del helado de yogurt -->
+                        <div class="benefit__item">
+                            <div class="benefits__icon">✦</div>
+                            <div class="benefits__text">Frescura del <strong>Mediterráneo</strong>.</div>
+                        </div>
+
+                        <!-- Contenido de beneficios del helado de yogurt -->
+                        <div class="benefit__item">
+                            <div class="benefits__icon">✦</div>
+                            <div class="benefits__text">Una fiesta de <strong>sabores</strong>.</div>
+                        </div>
+                    </div>
+                    <div class="container__buttons"><a title="Descubre más" href="tienda.html" class="button">Descubre
+                            más</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección "Suscripción al Newsletter" 
+        Descripción: En esta sección se invita a los usuarios a suscribirse al newsletter para recibir lanzamientos de nuevos sabores griegos y un descuento exclusivo en su primera compra. -->
+        <section class="newsletter">
+            <div class="newsletter__container">
+                <h2 class="newsletter__title">¡Únete al Club del los <span class="about__tag">&nbsp;Helado de
+                        Yogurt&nbsp;</span>!</h2>
+                <p class="newsletter__description">Suscríbete para recibir lanzamientos de nuevos sabores griegos y un
+                    <strong>35% de descuento</strong> en tu primera compra.
+                </p>
+
+                <!-- Contenido de formulario de suscripción al newsletter -->
+                <form action="#" method="post" class="newsletter__form">
+                    <!-- Campo de correo electrónico con etiqueta y botón de envío -->
+                    <div class="newsletter__group">
+                        <label for="email" class="newsletter__label"></label>
+                        <!-- El atributo "required" asegura que el campo no pueda quedar vacío al enviar el formulario, garantizando que los usuarios proporcionen su nombre completo para completar el proceso de registro. -->
+                        <input type="email" id="email" name="email" class="newsletter__input"
+                            placeholder="Correo electrónico" required>
+                        <!-- Botón de envío del formulario -->
+                        <button type="submit" title="Enviar" class="newsletter__button">Enviar</button>
+                    </div>
+
+                    <!-- Campo de consentimiento para aceptar los términos y condiciones con un enlace a la página de políticas -->
+                    <div class="newsletter__consent">
+                        <!-- El atributo "required" asegura que el campo no pueda quedar vacío al enviar el formulario, garantizando que los usuarios proporcionen su nombre completo para completar el proceso de registro. -->
+                        <input type="checkbox" id="consent" name="consent" class="newsletter__checkbox" required>
+                        <label for="consent" class="newsletter__label">Acepto los <a href="politicas.html"
+                                title="Términos y Condiciones" class="form__link">términos y condiciones</a></label>
+                    </div>
+                </form>
+
+                <!-- Contenido de mensaje legal sobre la privacidad de los datos y la posibilidad de desuscribirse del newsletter en cualquier momento -->
+                <p class="newsletter__legal">Prometemos solo enviarte cosas dulces. Puedes desuscribirte cuando
+                    quieras.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sección de pie de página, se repite en todas las páginas para mantener la consistencia de navegación -->
+    <footer class="footer">
+        <div class="footer__container">
+            <!-- Sección de información de la marca, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <a href="index.html" title="Thera" class="footer__logo">
+                    <picture>
+                        <source srcset="images/logo-blanco.webp" type="image/webp">
+                        <source srcset="images/logo-blanco.png" type="image/png">
+                        <img src="images/logo-blanco.png" alt="Logo Thera" loading="lazy" title="Logo Thera">
+                    </picture>
+                </a>
+                <p class="footer__text">Llevando la tradición del yogurt griego a una experiencia helada inolvidable.
+                    Calidad artesanal en cada bocado.</p>
+                <!-- Sección de redes sociales, se repite en todas las páginas para mantener la consistencia de navegación -->
+                <div class="footer__social">
+                    <a href="https://www.pinterest.com" title="Pinterest" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/pinterest.svg" class="footer__social--img" alt="Pinterest" title="Pinterest"
+                            loading="lazy">
+                    </a>
+                    <a href="https://facebook.com" title="Facebook" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/facebook.svg" class="footer__social--img" alt="Facebook" title="Facebook"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.instagram.com" title="Instagram" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/instagram.svg" class="footer__social--img" alt="Instagram" title="Instagram"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.twitter.com" title="Twitter" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/twitter.svg" class="footer__social--img" alt="Twitter" title="Twitter"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.tiktok.com" title="TikTok" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/tiktok.svg" class="footer__social--img" alt="TikTok" title="TikTok"
+                            loading="lazy">
+                    </a>
+                </div>
+            </div>
+            <!-- Sección de enlaces de ayuda, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">AYUDA</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="preguntas.html" title="Preguntas Frecuentes"
+                            class="footer__link">PREGUNTAS FRECUENTES</a></li>
+                    <li class="footer__item"><a href="contacto.html" title="Contacto"
+                            class="footer__link">CONTÁCTANOS</a></li>
+                    <li class="footer__item"><a href="registrate.html" title="Registro"
+                            class="footer__link">REGÍSTRATE</a></li>
+                </ul>
+            </div>
+            <!-- Sección de enlaces de políticas, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">POLÍTICAS</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="politicas.html#terminos" title="Términos y Condiciones"
+                            class="footer__link">TÉRMINOS Y CONDICIONES</a></li>
+                    <li class="footer__item"><a href="politicas.html#cookies" title="Política de Cookies"
+                            class="footer__link">POLÍTICA DE COOKIES</a></li>
+                    <li class="footer__item"><a href="politicas.html#privacidad" title="Política de Privacidad"
+                            class="footer__link">POLÍTICA DE PRIVACIDAD</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Sección de derechos reservados, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="footer__bottom">
+            <p class="footer__copy">&copy; 2026 Thera. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Inicio Sesión - Thera</title>
+    <link rel='icon' href='images/logo.svg' type='image/x-icon'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' href='css/main.css'>
+    <script src='js/main.js' defer></script>
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Thera ">
+    <meta name="description" content="Helados de yogurt griego artesanales.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://metatags.io/">
+    <meta property="og:title" content="Thera ">
+    <meta property="og:description" content="Helados de yogurt griego artesanales.">
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://metatags.io/">
+    <meta property="twitter:title" content="Thera ">
+    <meta property="twitter:description" content="Helados de yogurt griego artesanales.">
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- Meta Tags Generated with https://metatags.io -->
+</head>
+
+<!-- Descripción: Este archivo HTML contiene la página de inicio de sesión a la cuenta del sitio web.
+Estructura general:
+- Encabezado
+- Barra de navegación
+- Anuncio promocional
+- Contenedor principal con formulario de inicio de sesión
+- Pie de página -->
+
+<body>
+<!-- Sección de Menu Hamburguesa y Menu Desktop
+    Descripción: Esta sección contiene el menú de navegación del sitio web, que incluye un menú hamburguesa para dispositivos móviles y un menú de escritorio para pantallas más grandes. --> 
+    <header class="header">
+            <!-- Sección de Menu Hamburguesa y Menu Desktop, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <nav class="header__nav">
+            <!-- Sección de Menu Hamburguesa -->
+            <input type="checkbox" id="menu-toggle" class="header__menu-checkbox">
+            <label for="menu-toggle" class="header__menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Sección de Menu Desktop, cuenta con inicio, tienda y registro, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="index.html" title="Inicio" class="header__nav--link">INICIO</a></li>
+                <li class="header__nav--item"><a href="tienda.html" title="Tienda" class="header__nav--link">TIENDA</a></li>
+                <li class="header__nav--item"><a href="registrate.html" title="Regístrate" class="header__nav--link">REGÍSTRATE</a></li>
+            </ul>
+
+            <!-- Sección de Logo, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <a href="index.html" title="Thera" class="header__nav--logo">
+                <picture>
+                    <source srcset="images/logo-blanco.webp" type="image/webp">
+                    <source srcset="images/logo-blanco.png" type="image/png">
+                    <img src="images/logo-blanco.png" alt="Logo Thera" title="Logo Thera" loading="lazy"
+                        aria-label="Logo Thera">
+                </picture>
+            </a>
+           
+            <!-- Sección de búsqueda, cuenta y carrito, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="cuenta.html" title="Cuenta" class="header__nav--link active">CUENTA</a></li>
+                <!-- Sección de Carrito -->
+                <li class="header__nav--item"><a href="carrito.html" title="Carrito" class="header__nav--link cart-container">
+                        CARRITO<span class="cart-badge">0</span></a></li>
+                <li class="header__nav--item">
+                    <!-- Sección de Búsqueda -->
+                    <form action="#" method="post" class="header__nav--search">
+                        <input type="text" placeholder="BUSCAR..." id="buscador" name="buscador" class="search-input">
+                        <button type="submit" title="Buscar" class="search-button">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Sección de Anuncio Promocional, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="header--advert">
+            <div class="header__advert--content">
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección de creación de cuenta
+        Descripción: En esta sección se muestra el formulario de inicio de sesión para que los usuarios puedan acceder a su cuenta. El diseño incluye un panel visual a la izquierda con una imagen atractiva y un formulario de inicio de sesión a la derecha, todo con una estética moderna y acolchada para una experiencia de usuario óptima. -->
+        <div class="form__container">
+            <!-- Contenedor principal con formulario de inicio de sesión -->
+            <div class="form__card">
+                <div class="form__visual form__visual--login">
+                    <div class="form__layer">
+                        <h1 class="form__promo-text">¡Hola de nuevo! - Bienvenido a tu cuenta</h1>
+                    </div>
+                </div>
+
+                <!-- Formulario de inicio de sesión -->
+                <div class="form__wrapper">
+                    <div class="form__header">
+                        <h2 class="form__title">Inicia Sesión</h2>
+                        <p class="form__subtitle">¿Aún no tienes cuenta? <a href="registrate.html" title="Regístrate"
+                                class="form__link">Regístrate</a></p>
+                    </div>
+
+                    <!--  Contenido del formulario de inicio de sesión, con campos para correo electrónico y contraseña, opción para mantener sesión iniciada y un botón de envío. -->
+                    <form action="#" method="post" class="form__form">
+                        <div class="form__field">
+                            <label for="login-email" class="form__label">Correo electrónico</label>
+                            <!-- El atributo "required" asegura que el campo no pueda quedar vacío al enviar el formulario, garantizando que los usuarios proporcionen su nombre completo para completar el proceso de registro. -->
+                            <input type="email" id="login-email" name="login-email" class="form__input"
+                                placeholder="ejemplo@gmail.com" required>
+                        </div>
+
+                        <!-- Campo de contraseña con enlace para recuperar contraseña, opción para mantener sesión iniciada y botón de envío. -->
+                        <div class="form__field">
+                            <div class="login-card__label-row">
+                                <label for="login-pass" class="form__label">Contraseña</label>
+                                <a href="#" title="¿Olvido su contraseña?" class="form__link">¿Olvido su contraseña?</a>
+                            </div>
+                            <!-- El atributo "required" asegura que el campo no pueda quedar vacío al enviar el formulario, garantizando que los usuarios proporcionen su nombre completo para completar el proceso de registro. -->                    
+                            <input type="password" id="login-pass" name="login-pass" class="form__input"
+                                placeholder="••••••••" required>
+                        </div>
+
+                        <!-- Opción para mantener sesión iniciada, con un checkbox y una etiqueta descriptiva. -->
+                        <div class="form__checkbox-group">
+                            <input type="checkbox" id="remember" name="remember" class="form__checkbox">
+                            <label for="remember">Mantener sesión iniciada</label>
+                        </div>
+
+                        <!-- Botón de envío para iniciar sesión, con un diseño destacado para atraer la atención del usuario. -->
+                       <div class="container__buttons"><button type="submit" title="Iniciar sesión" class="button">Iniciar Sesión</button></div>
+                    </form>
+
+                    <!-- Sección de seguridad de datos, con un mensaje que asegura a los usuarios que sus datos están protegidos. -->
+                    <div class="form__footer">
+                        <p class="form__secure">Tus datos están protegidos con Thera</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sección de pie de página, se repite en todas las páginas para mantener la consistencia de navegación -->
+    <footer class="footer">
+        <div class="footer__container">
+            <!-- Sección de información de la marca, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <a href="index.html" title="Thera" class="footer__logo">
+                    <picture>
+                        <source srcset="images/logo-blanco.webp" type="image/webp">
+                        <source srcset="images/logo-blanco.png" type="image/png">
+                        <img src="images/logo-blanco.png" alt="Logo Thera" loading="lazy" title="Logo Thera">
+                    </picture>
+                </a>
+                <p class="footer__text">Llevando la tradición del yogurt griego a una experiencia helada inolvidable.
+                    Calidad artesanal en cada bocado.</p>
+                <!-- Sección de redes sociales, se repite en todas las páginas para mantener la consistencia de navegación -->
+                <div class="footer__social">
+                    <a href="https://www.pinterest.com" title="Pinterest" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/pinterest.svg" class="footer__social--img" alt="Pinterest" title="Pinterest"
+                            loading="lazy">
+                    </a>
+                    <a href="https://facebook.com" title="Facebook" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/facebook.svg" class="footer__social--img" alt="Facebook" title="Facebook"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.instagram.com" title="Instagram" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/instagram.svg" class="footer__social--img" alt="Instagram" title="Instagram"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.twitter.com" title="Twitter" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/twitter.svg" class="footer__social--img" alt="Twitter" title="Twitter"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.tiktok.com" title="TikTok" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/tiktok.svg" class="footer__social--img" alt="TikTok" title="TikTok"
+                            loading="lazy">
+                    </a>
+                </div>
+            </div>
+            <!-- Sección de enlaces de ayuda, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">AYUDA</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="preguntas.html" title="Preguntas Frecuentes"
+                            class="footer__link">PREGUNTAS FRECUENTES</a></li>
+                    <li class="footer__item"><a href="contacto.html" title="Contacto"
+                            class="footer__link">CONTÁCTANOS</a></li>
+                    <li class="footer__item"><a href="registrate.html" title="Registro"
+                            class="footer__link">REGÍSTRATE</a></li>
+                </ul>
+            </div>
+            <!-- Sección de enlaces de políticas, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">POLÍTICAS</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="politicas.html#terminos" title="Términos y Condiciones"
+                            class="footer__link">TÉRMINOS Y CONDICIONES</a></li>
+                    <li class="footer__item"><a href="politicas.html#cookies" title="Política de Cookies"
+                            class="footer__link">POLÍTICA DE COOKIES</a></li>
+                    <li class="footer__item"><a href="politicas.html#privacidad" title="Política de Privacidad"
+                            class="footer__link">POLÍTICA DE PRIVACIDAD</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Sección de derechos reservados, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="footer__bottom">
+            <p class="footer__copy">&copy; 2026 Thera. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

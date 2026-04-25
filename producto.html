@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Producto - Thera</title>
+    <link rel='icon' href='images/logo.svg' type='image/x-icon'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' href='css/main.css'>
+    <script src='js/main.js' defer></script>
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Thera ">
+    <meta name="description" content="Helados de yogurt griego artesanales.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://metatags.io/">
+    <meta property="og:title" content="Thera ">
+    <meta property="og:description" content="Helados de yogurt griego artesanales.">
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://metatags.io/">
+    <meta property="twitter:title" content="Thera ">
+    <meta property="twitter:description" content="Helados de yogurt griego artesanales.">
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- Meta Tags Generated with https://metatags.io -->
+</head>
+
+<!-- Descripción: Este archivo HTML contiene la página de producto del sitio web.
+Estructura general:
+- Encabezado
+- Barra de navegación
+- Anuncio promocional
+- Contenedor principal con información del producto
+- Galería de imágenes
+- Opciones de producto (tamaño, cantidad)
+- Botones de acción (añadir al carrito, favorito)
+- Beneficios del producto
+- Sección de video promocional
+- Pie de página -->
+
+<body>
+<!-- Sección de Menu Hamburguesa y Menu Desktop
+    Descripción: Esta sección contiene el menú de navegación del sitio web, que incluye un menú hamburguesa para dispositivos móviles y un menú de escritorio para pantallas más grandes. --> 
+    <header class="header">
+            <!-- Sección de Menu Hamburguesa y Menu Desktop, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <nav class="header__nav">
+            <!-- Sección de Menu Hamburguesa -->
+            <input type="checkbox" id="menu-toggle" class="header__menu-checkbox">
+            <label for="menu-toggle" class="header__menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Sección de Menu Desktop, cuenta con inicio, tienda y registro, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="index.html" title="Inicio" class="header__nav--link">INICIO</a></li>
+                <li class="header__nav--item"><a href="tienda.html" title="Tienda" class="header__nav--link">TIENDA</a></li>
+                <li class="header__nav--item"><a href="registrate.html" title="Regístrate" class="header__nav--link">REGÍSTRATE</a></li>
+            </ul>
+
+            <!-- Sección de Logo, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <a href="index.html" title="Thera" class="header__nav--logo">
+                <picture>
+                    <source srcset="images/logo-blanco.webp" type="image/webp">
+                    <source srcset="images/logo-blanco.png" type="image/png">
+                    <img src="images/logo-blanco.png" alt="Logo Thera" title="Logo Thera" loading="lazy"
+                        aria-label="Logo Thera">
+                </picture>
+            </a>
+           
+            <!-- Sección de búsqueda, cuenta y carrito, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="cuenta.html" title="Cuenta" class="header__nav--link">CUENTA</a></li>
+                <!-- Sección de Carrito -->
+                <li class="header__nav--item"><a href="carrito.html" title="Carrito" class="header__nav--link cart-container">
+                        CARRITO<span class="cart-badge">0</span></a></li>
+                <li class="header__nav--item">
+                    <!-- Sección de Búsqueda -->
+                    <form action="#" method="post" class="header__nav--search">
+                        <input type="text" placeholder="BUSCAR..." id="buscador" name="buscador" class="search-input">
+                        <button type="submit" title="Buscar" class="search-button">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Sección de Anuncio Promocional, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="header--advert">
+            <div class="header__advert--content">
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección container principal de producto
+         Descripción: Esta sección contiene toda la información relevante sobre el producto, incluyendo una galería de imágenes, descripción detallada, opciones de tamaño y cantidad, beneficios destacados y una sección de video promocional. El diseño es limpio y organizado, con un enfoque en la experiencia del usuario para facilitar la navegación y la toma de decisiones de compra. Cada elemento está cuidadosamente diseñado para resaltar las características únicas del producto y proporcionar una experiencia de compra atractiva y satisfactoria. -->
+        <div class="product-detail">
+            <div class="product-detail__container">
+
+                <!-- Sección de galería de imágenes del producto -->
+                <div class="product-detail__gallery">
+                    <div class="product-detail__main-img-wrapper">
+                        <!-- Sección de imagen principal del producto con soporte para formatos WebP y JPG -->
+                        <picture id="main-picture">
+                            <source id="main-source" srcset="images/product-espresso-napolitano.webp" type="image/webp">
+                            <source id="main-source-img" srcset="images/product-espresso-napolitano.jpg"
+                                type="image/jpg">
+                            <img src="images/product-espresso-napolitano.webp" id="main-display"
+                                alt="Helado de Espresso Napolitano" class="product-detail__main-img" loading="lazy">
+                        </picture>
+                    </div>
+                    <!-- Sección de miniaturas de la galería del producto con soporte para formatos WebP y JPG -->
+                    <div class="product-detail__thumbs">
+                        <picture class="product-detail__thumb product-detail__thumb--active">
+                            <source srcset="images/product-espresso-napolitano.webp" type="image/webp">
+                            <source srcset="images/product-espresso-napolitano.jpg" type="image/jpg">
+                            <img src="images/product-espresso-napolitano.webp" alt="Vista Principal" loading="lazy">
+                        </picture>
+                        <!-- Sección de miniaturas adicionales para mostrar diferentes vistas del producto, como detalles e ingredientes, con soporte para formatos WebP y JPG -->
+                        <picture class="product-detail__thumb">
+                            <source srcset="images/product-espresso-napolitano-detail.webp" type="image/webp">
+                            <source srcset="images/product-espresso-napolitano-detail.jpg" type="image/jpg">
+                            <img src="images/product-espresso-napolitano-detail.webp" alt="Vista Detalle" loading="lazy">
+                        </picture>
+                        <!-- Sección de miniaturas adicionales para mostrar diferentes vistas del producto, como detalles e ingredientes, con soporte para formatos WebP y JPG -->
+                        <picture class="product-detail__thumb">
+                            <source srcset="images/espresso.webp" type="image/webp">
+                            <source srcset="images/espresso.jpg" type="image/jpg">
+                            <img src="images/espresso.webp" alt="Vista Ingredientes" loading="lazy">
+                        </picture>
+                    </div>
+                </div>
+                <!-- Sección de lightbox para mostrar la imagen ampliada del producto al hacer clic en la imagen principal, con soporte para formatos WebP y JPG -->
+                <div id="lightbox" class="lightbox">
+                    <div id="lightbox-backdrop" class="lightbox__backdrop"></div>
+                    <picture class="lightbox__content">
+                        <span id="lightbox-close" class="lightbox__close">&times;</span>
+                        <img id="lightbox-image" src="images/product-espresso-napolitano.webp" alt="Imagen ampliada" loading="lazy">
+                    </picture>
+                </div>
+                <!-- Sección de información del producto, incluyendo título, precio, descripción, opciones de tamaño y cantidad, beneficios destacados y botones de acción para añadir al carrito y marcar como favorito -->
+                <section class="product-detail__info">
+                    <div class="product-detail__header">
+                        <span class="product-detail__tag">Best Seller</span>
+                        <h1 class="product-detail__title">Espresso Napolitano</h1>
+                        <p class="product-detail__price">10.00 €</p>
+                    </div>
+                    <!-- Contenido descriptivo del producto, resaltando sus características únicas, ingredientes y beneficios para el consumidor, con un enfoque en la calidad y la experiencia de sabor que ofrece el helado de yogurt griego con café y caramelo -->
+                    <div class="product-detail__description">
+                        <p>Nuestro helado de yogurt griego insignia. Elaborado con café y caramelo. Alto en proteína y
+                            100% natural. Disfruta de la combinación perfecta de espresso italiano y caramelo
+                            napolitano, envueltos en nuestra base de yogurt griego cremoso. Este helado premium combina
+                            la intensidad del café con notas dulces y suaves, creando una experiencia sensorial única.
+                            Ideal para los amantes del café que buscan una alternativa refrescante y nutritiva. Perfecto
+                            para cualquier momento del día.</p>
+                    </div>
+                    <!-- Contenido de opciones del producto, permitiendo a los usuarios seleccionar el tamaño y la cantidad deseada antes de añadir el producto al carrito, con botones claramente etiquetados para facilitar la interacción y mejorar la experiencia de compra -->
+                    <div class="product-detail__options">
+                        <div class="product-detail__option">
+                            <label class="product-detail__label">Tamaño</label>
+                            <div class="product-detail__selector">
+                                <button class="button" title="Seleccionar 490 ml">490 ml</button>
+                                <button class="button" title="Seleccionar 1 Litro">1 Litro</button>
+                            </div>
+                        </div>
+                        <!-- Contenido de opciones del producto, permitiendo a los usuarios seleccionar el tamaño y la cantidad deseada antes de añadir el producto al carrito, con botones claramente etiquetados para facilitar la interacción y mejorar la experiencia de compra -->
+                        <div class="product-detail__option">
+                            <label class="product-detail__label">Cantidad</label>
+                            <div class="product-detail__quantity-control">
+                                <button class="product-detail__qty-btn" title="Reducir cantidad">-</button>
+                                <span class="product-detail__qty-val">1</span>
+                                <button class="product-detail__qty-btn" title="Aumentar cantidad">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Contenido de acciones del producto, con un botón para añadir el producto al carrito que incluye atributos de datos para facilitar la integración con JavaScript y un botón de favorito para que los usuarios puedan marcar el producto como deseado -->
+                    <div class="product-detail__actions">
+                        <button class="button js-add-to-cart" title="Añadir al carrito" data-nombre="Espresso Napolitano" data-precio="10.00"
+                            data-imagen="images/espresso-napolitano.jpg">Añadir al carrito</button>
+                        <button class="button" title="Agregar a favoritos">♥</button>
+                    </div>
+                    <!-- Contenido de beneficios del producto, destacando las características clave y los aspectos diferenciadores que hacen que este helado de yogurt griego con café y caramelo sea una opción atractiva para los consumidores, utilizando iconos o indicadores visuales para resaltar cada beneficio de manera clara y efectiva -->
+                    <div class="product-detail__benefits">
+                        <div class="product-detail__benefit">
+                            <span class="product-detail__benefit-icon">✦</span>
+                            <span class="product-detail__benefit-text">Yogurt Griego Real</span>
+                        </div>
+                        <div class="product-detail__benefit">
+                            <span class="product-detail__benefit-icon">✦</span>
+                            <span class="product-detail__benefit-text">Sin Azúcar Añadida</span>
+                        </div>
+                        <div class="product-detail__benefit">
+                            <span class="product-detail__benefit-icon">✦</span>
+                            <span class="product-detail__benefit-text">15g de Proteína</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- Sección de video promocional del producto, con un diseño atractivo  -->
+        <div class="product-video">
+            <div class="product-video__container">
+                <h2 class="video__title">Siente la Textura, Vive <span class="about__tag">&nbsp;Momento&nbsp;</span>
+                </h2>
+                <p class="video__description">Descubre la magia de nuestros helados de yogurt griego, donde cada
+                    cucharada es una experiencia de sabor y textura inigualable. Elaborados con ingredientes naturales y
+                    sin azúcares añadidos, nuestros helados son el equilibrio perfecto entre indulgencia y nutrición.
+                    Con 15 gramos de proteína por porción, son la opción ideal para quienes buscan disfrutar de un
+                    postre delicioso sin comprometer su bienestar. Siente la cremosidad única y el sabor auténtico que
+                    solo Thera puede ofrecerte. ¡Vive el momento con cada bocado!</p>
+            </div>
+
+            <!-- Contenido de la sección de video promocional, con una selección de videos que muestran diferentes aspectos del producto, como su elaboración, ingredientes y experiencia de consumo, utilizando un diseño de carrusel para permitir a los usuarios navegar fácilmente entre los videos y disfrutar de una experiencia visual atractiva -->
+            <div class="video-slider">
+                <div class="slider-container">
+                    <!-- Contenido de cada tarjeta de video -->
+                    <article class="video-card">
+                        <div class="video-wrapper">
+                            <video poster="images/women.jpg" preload="none" loop muted playsinline>
+                                <source src="video/women.webm" type="video/webm">
+                                <source src="video/women.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="video-info">
+                            <h3>Albacocca</h3>
+                        </div>
+                    </article>
+
+                    <!-- Contenido de cada tarjeta de video -->
+                    <article class="video-card active">
+                        <div class="video-wrapper">
+                            <video poster="images/icecream.jpg" preload="none" loop muted playsinline>
+                                <source src="video/icecream.webm" type="video/webm">
+                                <source src="video/icecream.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="video-info">
+                            <h3>Sabores Únicos</h3>
+                        </div>
+                    </article>
+
+                    <!-- Contenido de cada tarjeta de video -->
+                    <article class="video-card">
+                        <div class="video-wrapper">
+                            <video poster="images/arandanos.jpg" preload="none" loop muted playsinline>
+                                <source src="video/arandanos.webm" type="video/webm">
+                                <source src="video/arandanos.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="video-info">
+                            <h3>Mirtilli Selvatici</h3>
+                        </div>
+                    </article>
+
+                    <!-- Contenido de cada tarjeta de video -->
+                    <article class="video-card">
+                        <div class="video-wrapper">
+                            <video poster="images/vainillacream.jpg" preload="none" loop muted playsinline>
+                                <source src="video/vainillacream.webm" type="video/webm">
+                                <source src="video/vainillacream.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="video-info">
+                            <h3>Vaniglia Mandorlata</h3>
+                        </div>
+                    </article>
+
+                    <!-- Contenido de cada tarjeta de video -->
+                    <article class="video-card">
+                        <div class="video-wrapper">
+                            <video poster="images/yogurt.jpg" preload="none" loop muted playsinline>
+                                <source src="video/yogurt.webm" type="video/webm">
+                                <source src="video/yogurt.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="video-info">
+                            <h3>Yogurt Griego</h3>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sección de pie de página, se repite en todas las páginas para mantener la consistencia de navegación -->
+    <footer class="footer">
+        <div class="footer__container">
+            <!-- Sección de información de la marca, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <a href="index.html" title="Thera" class="footer__logo">
+                    <picture>
+                        <source srcset="images/logo-blanco.webp" type="image/webp">
+                        <source srcset="images/logo-blanco.png" type="image/png">
+                        <img src="images/logo-blanco.png" alt="Logo Thera" loading="lazy" title="Logo Thera">
+                    </picture>
+                </a>
+                <p class="footer__text">Llevando la tradición del yogurt griego a una experiencia helada inolvidable.
+                    Calidad artesanal en cada bocado.</p>
+                <!-- Sección de redes sociales, se repite en todas las páginas para mantener la consistencia de navegación -->
+                <div class="footer__social">
+                    <a href="https://www.pinterest.com" title="Pinterest" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/pinterest.svg" class="footer__social--img" alt="Pinterest" title="Pinterest"
+                            loading="lazy">
+                    </a>
+                    <a href="https://facebook.com" title="Facebook" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/facebook.svg" class="footer__social--img" alt="Facebook" title="Facebook"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.instagram.com" title="Instagram" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/instagram.svg" class="footer__social--img" alt="Instagram" title="Instagram"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.twitter.com" title="Twitter" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/twitter.svg" class="footer__social--img" alt="Twitter" title="Twitter"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.tiktok.com" title="TikTok" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/tiktok.svg" class="footer__social--img" alt="TikTok" title="TikTok"
+                            loading="lazy">
+                    </a>
+                </div>
+            </div>
+            <!-- Sección de enlaces de ayuda, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">AYUDA</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="preguntas.html" title="Preguntas Frecuentes"
+                            class="footer__link">PREGUNTAS FRECUENTES</a></li>
+                    <li class="footer__item"><a href="contacto.html" title="Contacto"
+                            class="footer__link">CONTÁCTANOS</a></li>
+                    <li class="footer__item"><a href="registrate.html" title="Registro"
+                            class="footer__link">REGÍSTRATE</a></li>
+                </ul>
+            </div>
+            <!-- Sección de enlaces de políticas, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">POLÍTICAS</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="politicas.html#terminos" title="Términos y Condiciones"
+                            class="footer__link">TÉRMINOS Y CONDICIONES</a></li>
+                    <li class="footer__item"><a href="politicas.html#cookies" title="Política de Cookies"
+                            class="footer__link">POLÍTICA DE COOKIES</a></li>
+                    <li class="footer__item"><a href="politicas.html#privacidad" title="Política de Privacidad"
+                            class="footer__link">POLÍTICA DE PRIVACIDAD</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Sección de derechos reservados, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="footer__bottom">
+            <p class="footer__copy">&copy; 2026 Thera. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Preguntas Frecuentes - Thera</title>
+    <link rel='icon' href='images/logo.svg' type='image/x-icon'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' href='css/main.css'>
+    <script src='js/main.js' defer></script>
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Thera ">
+    <meta name="description" content="Helados de yogurt griego artesanales.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://metatags.io/">
+    <meta property="og:title" content="Thera ">
+    <meta property="og:description" content="Helados de yogurt griego artesanales.">
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://metatags.io/">
+    <meta property="twitter:title" content="Thera ">
+    <meta property="twitter:description" content="Helados de yogurt griego artesanales.">
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- Meta Tags Generated with https://metatags.io -->
+</head>
+
+<!-- Descripción: Este archivo HTML contiene la página de preguntas frecuentes del sitio web.
+Estructura general:
+- Encabezado
+- Barra de navegación
+- Anuncio promocional
+- Contenedor principal con preguntas frecuentes
+- Pie de página -->
+
+<body>
+<!-- Sección de Menu Hamburguesa y Menu Desktop
+    Descripción: Esta sección contiene el menú de navegación del sitio web, que incluye un menú hamburguesa para dispositivos móviles y un menú de escritorio para pantallas más grandes. --> 
+    <header class="header">
+            <!-- Sección de Menu Hamburguesa y Menu Desktop, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <nav class="header__nav">
+            <!-- Sección de Menu Hamburguesa -->
+            <input type="checkbox" id="menu-toggle" class="header__menu-checkbox">
+            <label for="menu-toggle" class="header__menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Sección de Menu Desktop, cuenta con inicio, tienda y registro, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="index.html" title="Inicio" class="header__nav--link">INICIO</a></li>
+                <li class="header__nav--item"><a href="tienda.html" title="Tienda" class="header__nav--link">TIENDA</a></li>
+                <li class="header__nav--item"><a href="registrate.html" title="Regístrate" class="header__nav--link">REGÍSTRATE</a></li>
+            </ul>
+
+            <!-- Sección de Logo, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <a href="index.html" title="Thera" class="header__nav--logo">
+                <picture>
+                    <source srcset="images/logo-blanco.webp" type="image/webp">
+                    <source srcset="images/logo-blanco.png" type="image/png">
+                    <img src="images/logo-blanco.png" alt="Logo Thera" title="Logo Thera" loading="lazy"
+                        aria-label="Logo Thera">
+                </picture>
+            </a>
+           
+            <!-- Sección de búsqueda, cuenta y carrito, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="cuenta.html" title="Cuenta" class="header__nav--link">CUENTA</a></li>
+                <!-- Sección de Carrito -->
+                <li class="header__nav--item"><a href="carrito.html" title="Carrito" class="header__nav--link cart-container">
+                        CARRITO<span class="cart-badge">0</span></a></li>
+                <li class="header__nav--item">
+                    <!-- Sección de Búsqueda -->
+                    <form action="#" method="post" class="header__nav--search">
+                        <input type="text" placeholder="BUSCAR..." id="buscador" name="buscador" class="search-input">
+                        <button type="submit" title="Buscar" class="search-button">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Sección de Anuncio Promocional, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="header--advert">
+            <div class="header__advert--content">
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+                <span>• SUSCRÍBETE Y AHORRA HASTA UN 15%</span>
+                <span>• Oferta especial por tiempo limitado</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección de banner principal
+        Descripción: Esta sección presenta un banner visualmente atractivo con una imagen de fondo relacionada con los productos de la tienda, acompañado de un título destacado y un subtítulo que invita a los usuarios a explorar la sección de preguntas frecuentes. El diseño utiliza colores y tipografía coherentes con la identidad de la marca para captar la atención del visitante y proporcionar una introducción clara al contenido de la página. -->
+        <section class="banner">
+            <div class="banner__content">
+                <h1 class="banner__title">¿Tienes preguntas? ¡Aquí están las respuestas!</h1>
+                <p class="banner__text">Encuentra respuestas a las preguntas más frecuentes sobre nuestros
+                    productos, envíos y más.</p>
+            </div>
+        </section>
+
+        <!-- Sección container de preguntas frecuentes
+        Descripción: Esta sección contiene una lista de preguntas frecuentes organizadas en un formato de acordeón para facilitar la navegación y lectura. Cada pregunta se presenta como un título que, al hacer clic, despliega la respuesta correspondiente. El diseño es limpio y moderno, con suficiente espacio entre los elementos para mejorar la legibilidad. Además, se utilizan iconos o indicadores visuales para mostrar claramente qué preguntas están abiertas o cerradas, proporcionando una experiencia de usuario intuitiva y agradable. -->
+        <div class="questions__container">
+
+            <!-- Contenido de la tarjeta de preguntas frecuentes -->
+            <div class="questions__card">
+                <div class="questions__layer">
+                    <h2 class="questions__layer-title">Preguntas Frecuentes <span class="about__tag">(FAQ)</span></h2>
+                </div>
+
+                <!-- Sección de contenido de preguntas frecuentes -->
+                <section class="questions__content">
+                    <h2 class="questions__title">Estas son las preguntas más frecuentes</h2>
+                    <p class="questions__description">En esta sección encontrarás respuestas a las preguntas más
+                        frecuentes sobre nuestros productos, envíos, devoluciones y más. Si no encuentras la respuesta
+                        que buscas, no dudes en contactarnos.</p>
+
+                    <!-- Contenido de preguntas y respuesta -->
+                    <div class="questions__item--group">
+                        <div class="questions__item">
+                            <h3 class="questions__item--title">¿Cuánto tiempo tarda el envío?</h3>
+                            <p class="questions__item--content">El tiempo de envío varía según tu ubicación, pero
+                                generalmente tarda entre 3 y 7 días hábiles. Recibirás un número de seguimiento para que
+                                puedas monitorear tu pedido.</p>
+                        </div>
+
+                        <!-- Contenido de preguntas y respuesta -->
+                        <div class="questions__item">
+                            <h3 class="questions__item--title">¿Ofrecen descuentos para compras al por mayor?</h3>
+                            <p class="questions__item--content">Sí, ofrecemos descuentos para compras al por mayor. Por
+                                favor, contáctanos con los detalles de tu pedido para que podamos proporcionarte una
+                                cotización personalizada.</p>
+                        </div>
+
+                        <!-- Contenido de preguntas y respuesta -->
+                        <div class="questions__item">
+                            <h3 class="questions__item--title">¿Cómo puedo contactar al servicio al cliente?</h3>
+                            <p class="questions__item--content">Puedes contactarnos a través de nuestro formulario de
+                                contacto en la página de contacto, o enviarnos un correo electrónico a <a
+                                    href="mailto:hola@thera.com" title="Enviar correo a hola@thera.com">hola@thera.com</a> y estaremos encantados de ayudarte
+                                con cualquier consulta o problema que puedas tener.</p>
+                        </div>
+
+                        <!-- Contenido de preguntas y respuesta -->
+                        <div class="questions__item">
+                            <h3 class="questions__item--title">¿Puedo cambiar mi dirección de envío después de realizar
+                                un pedido?</h3>
+                            <p class="questions__item--content">Si necesitas cambiar tu dirección de envío, por favor
+                                contáctanos lo antes posible. Haremos todo lo posible para actualizar la información
+                                antes de que tu pedido sea procesado y enviado.</p>
+                        </div>
+
+                        <!-- Contenido de preguntas y respuesta -->
+                        <div class="questions__item">
+                            <h3 class="questions__item--title">¿Cómo puedo rastrear mi pedido?</h3>
+                            <p class="questions__item--content">Una vez que tu pedido haya sido enviado, recibirás un
+                                correo electrónico con un número de seguimiento. Puedes usar este número para rastrear
+                                tu pedido a través del sitio web del transportista.</p>
+                        </div>
+
+                        <!-- Contenido de preguntas y respuesta -->
+                        <div class="questions__item">
+                            <h3 class="questions__item--title">¿Puedo cancelar mi pedido?</h3>
+                            <p class="questions__item--content">Si deseas cancelar tu pedido, por favor contáctanos lo
+                                antes posible. Si tu pedido aún no ha sido procesado, podremos cancelarlo sin problemas.
+                                Sin embargo, si tu pedido ya ha sido procesado o enviado, es posible que no podamos
+                                cancelarlo, pero estaremos encantados de ayudarte con una devolución si es necesario.
+                            </p>
+                        </div>
+
+                        <!-- Contenido de preguntas y respuesta -->
+                        <div class="questions__item">
+                            <h3 class="questions__item--title">¿Cómo puedo solicitar un reembolso?</h3>
+                            <p class="questions__item--content">Si necesitas solicitar un reembolso, por favor
+                                contáctanos a través de nuestro formulario de <a href="contacto.html" title="Contacto"
+                                    class="form__link">contacto</a> o envíanos un correo electrónico a <a
+                                    href="mailto:hola@thera.com" title="Enviar correo a hola@thera.com">hola@thera.com</a> con los detalles de tu pedido y el
+                                motivo de la solicitud. Revisaremos tu caso y te proporcionaremos instrucciones sobre
+                                cómo proceder con el reembolso.</p>
+                        </div>
+
+                        <!-- Contenido de preguntas y respuesta -->
+                        <div class="questions__item">
+                            <h3 class="questions__item--title">¿Puedo obtener una factura de mi compra?</h3>
+                            <p class="questions__item--content">Sí, puedes solicitar una factura de tu compra. Por
+                                favor, contáctanos a través de nuestro formulario de contacto o envíanos un correo
+                                electrónico a <a href="mailto:hola@thera.com" title="Enviar correo a hola@thera.com">hola@thera.com</a> con los detalles de tu
+                                pedido.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sección de pie de página, se repite en todas las páginas para mantener la consistencia de navegación -->
+    <footer class="footer">
+        <div class="footer__container">
+            <!-- Sección de información de la marca, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <a href="index.html" title="Thera" class="footer__logo">
+                    <picture>
+                        <source srcset="images/logo-blanco.webp" type="image/webp">
+                        <source srcset="images/logo-blanco.png" type="image/png">
+                        <img src="images/logo-blanco.png" alt="Logo Thera" loading="lazy" title="Logo Thera">
+                    </picture>
+                </a>
+                <p class="footer__text">Llevando la tradición del yogurt griego a una experiencia helada inolvidable.
+                    Calidad artesanal en cada bocado.</p>
+                <!-- Sección de redes sociales, se repite en todas las páginas para mantener la consistencia de navegación -->
+                <div class="footer__social">
+                    <a href="https://www.pinterest.com" title="Pinterest" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/pinterest.svg" class="footer__social--img" alt="Pinterest" title="Pinterest"
+                            loading="lazy">
+                    </a>
+                    <a href="https://facebook.com" title="Facebook" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/facebook.svg" class="footer__social--img" alt="Facebook" title="Facebook"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.instagram.com" title="Instagram" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/instagram.svg" class="footer__social--img" alt="Instagram" title="Instagram"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.twitter.com" title="Twitter" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/twitter.svg" class="footer__social--img" alt="Twitter" title="Twitter"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.tiktok.com" title="TikTok" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/tiktok.svg" class="footer__social--img" alt="TikTok" title="TikTok"
+                            loading="lazy">
+                    </a>
+                </div>
+            </div>
+            <!-- Sección de enlaces de ayuda, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">AYUDA</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="preguntas.html" title="Preguntas Frecuentes"
+                            class="footer__link">PREGUNTAS FRECUENTES</a></li>
+                    <li class="footer__item"><a href="contacto.html" title="Contacto"
+                            class="footer__link">CONTÁCTANOS</a></li>
+                    <li class="footer__item"><a href="registrate.html" title="Registro"
+                            class="footer__link">REGÍSTRATE</a></li>
+                </ul>
+            </div>
+            <!-- Sección de enlaces de políticas, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">POLÍTICAS</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="politicas.html#terminos" title="Términos y Condiciones"
+                            class="footer__link">TÉRMINOS Y CONDICIONES</a></li>
+                    <li class="footer__item"><a href="politicas.html#cookies" title="Política de Cookies"
+                            class="footer__link">POLÍTICA DE COOKIES</a></li>
+                    <li class="footer__item"><a href="politicas.html#privacidad" title="Política de Privacidad"
+                            class="footer__link">POLÍTICA DE PRIVACIDAD</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Sección de derechos reservados, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="footer__bottom">
+            <p class="footer__copy">&copy; 2026 Thera. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

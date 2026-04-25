@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Confirmación de Pago - Thera</title>
+    <link rel='icon' href='images/logo.svg' type='image/x-icon'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' href='css/main.css'>
+    <script src='js/main.js' defer></script>
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Thera ">
+    <meta name="description" content="Helados de yogurt griego artesanales.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://metatags.io/">
+    <meta property="og:title" content="Thera ">
+    <meta property="og:description" content="Helados de yogurt griego artesanales.">
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://metatags.io/">
+    <meta property="twitter:title" content="Thera ">
+    <meta property="twitter:description" content="Helados de yogurt griego artesanales.">
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png">
+
+    <!-- Meta Tags Generated with https://metatags.io -->
+</head>
+
+<!-- Descripción: Este archivo HTML contiene la página de pago del sitio web.
+Estructura general:
+- Encabezado
+- Barra de navegación
+- Contenedor principal con formulario de tarjeta pago
+- Sección de confirmación de pago
+- Pie de página -->
+
+<body>
+<!-- Sección de Menu Hamburguesa y Menu Desktop
+    Descripción: Esta sección contiene el menú de navegación del sitio web, que incluye un menú hamburguesa para dispositivos móviles y un menú de escritorio para pantallas más grandes. --> 
+    <header class="header">
+            <!-- Sección de Menu Hamburguesa y Menu Desktop, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <nav class="header__nav">
+            <!-- Sección de Menu Hamburguesa -->
+            <input type="checkbox" id="menu-toggle" class="header__menu-checkbox">
+            <label for="menu-toggle" class="header__menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Sección de Menu Desktop, cuenta con inicio, tienda y registro, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="index.html" title="Inicio" class="header__nav--link">INICIO</a></li>
+                <li class="header__nav--item"><a href="tienda.html" title="Tienda" class="header__nav--link">TIENDA</a></li>
+                <li class="header__nav--item"><a href="registrate.html" title="Regístrate" class="header__nav--link">REGÍSTRATE</a></li>
+            </ul>
+
+            <!-- Sección de Logo, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <a href="index.html" title="Thera" class="header__nav--logo">
+                <picture>
+                    <source srcset="images/logo-blanco.webp" type="image/webp">
+                    <source srcset="images/logo-blanco.png" type="image/png">
+                    <img src="images/logo-blanco.png" alt="Logo Thera" title="Logo Thera" loading="lazy"
+                        aria-label="Logo Thera">
+                </picture>
+            </a>
+           
+            <!-- Sección de búsqueda, cuenta y carrito, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <ul class="header__nav--list">
+                <li class="header__nav--item"><a href="cuenta.html" title="Cuenta" class="header__nav--link">CUENTA</a></li>
+                <!-- Sección de Carrito -->
+                <li class="header__nav--item"><a href="carrito.html" title="Carrito" class="header__nav--link cart-container">
+                        CARRITO<span class="cart-badge">0</span></a></li>
+                <li class="header__nav--item">
+                    <!-- Sección de Búsqueda -->
+                    <form action="#" method="post" class="header__nav--search">
+                        <input type="text" placeholder="BUSCAR..." id="buscador" name="buscador" class="search-input">
+                        <button type="submit" title="Buscar" class="search-button">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección de generación de pago con tarjeta de crédito, debito o prepago
+         Descripción: Esta sección contiene un formulario de pago con tarjeta de crédito, que incluye campos para el número de tarjeta, el nombre del titular, la fecha de vencimiento y el código CVV. -->
+        <div class="checkout-container">
+            <!-- Sección container de pago con tarjeta de crédito, debito o prepago -->
+            <!-- Contenedor principal de pago con tarjeta de crédito, debito o prepago -->
+            <div class="credit-card">
+                <div class="credit-card__front">
+                    <!-- Sección de visualización de la tarjeta de crédito, debito o prepago -->
+                    <div class="credit-card__empty-container">
+                    </div>
+                    <div class="credit-card__number">•••• •••• •••• ••••</div>
+                    <div class="credit-card__info-row">
+                        <div class="credit-card__info-box">
+                            <span class="credit-card__label">Titular de la tarjeta</span>
+                            <div class="credit-card__holder-name"></div>
+                        </div>
+                        <!-- Sección de visualización de la fecha de vencimiento de la tarjeta de crédito, debito o prepago -->
+                        <div class="credit-card__info-box">
+                            <span class="credit-card__label">Expira</span>
+                            <div class="credit-card__expiration">
+                                <span class="credit-card__exp-month">MM</span>
+                                <span>/</span>
+                                <span class="credit-card__exp-year">AA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sección de visualización del reverso de la tarjeta de crédito, debito o prepago, que incluye la banda magnética y el campo para el código CVV -->
+                <div class="credit-card__back">
+                    <div class="credit-card__stripe"></div>
+                    <div class="credit-card__cvv-section">
+                        <span class="credit-card__label">CVV</span>
+                        <div class="credit-card__cvv-display"></div>
+                    </div>
+                </div>
+            </div>
+            <!-- Sección de formulario de pago con tarjeta de crédito, debito o prepago -->
+            <form action="#" method="post" class="card-form">
+                <div class="card-form__field">
+                    <span class="card-form__label">Número de tarjeta</span>
+                    <input type="number" class="card-form__input card-form__input-number" id="cardNumber">
+                </div>
+                <!-- Sección de formulario para el nombre del titular de la tarjeta de crédito, debito o prepago -->
+                <div class="card-form__field">
+                    <span class="card-form__label">Titular de la tarjeta</span>
+                    <input type="text" maxlength="26" class="card-form__input card-form__input-holder">
+                </div>
+                <!-- Sección de formulario para la fecha de vencimiento de la tarjeta de crédito, debito o prepago -->
+                <div class="card-form__row">
+                    <div class="card-form__field">
+                        <span class="card-form__label">MES</span>
+                        <select name="exp-month" id="exp-month" class="card-form__input card-form__select-month">
+                            <option value="month" selected disabled>month</option>
+                            <option value="01">01</option>
+                            <option value="02">02</option>
+                            <option value="03">03</option>
+                            <option value="04">04</option>
+                            <option value="05">05</option>
+                            <option value="06">06</option>
+                            <option value="07">07</option>
+                            <option value="08">08</option>
+                            <option value="09">09</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                        </select>
+                    </div>
+                    <!-- Sección de formulario para el año de vencimiento de la tarjeta de crédito, debito o prepago -->
+                    <div class="card-form__field">
+                        <span class="card-form__label">AÑO</span>
+                        <select name="exp-year" id="exp-year" class="card-form__input card-form__select-year">
+                            <option value="2026">2026</option>
+                            <option value="2027">2027</option>
+                            <option value="2028">2028</option>
+                            <option value="2029">2029</option>
+                            <option value="2030">2030</option>
+                            <option value="2031">2031</option>
+                            <option value="2032">2032</option>
+                            <option value="2033">2033</option>
+                            <option value="2034">2034</option>
+                            <option value="2035">2035</option>
+                            <option value="2036">2036</option>
+                        </select>
+                    </div>
+                    <!-- Sección de formulario para el código CVV de la tarjeta de crédito, debito o prepago -->
+                    <div class="card-form__field">
+                        <span class="card-form__label">cvv</span>
+                        <input type="number" class="card-form__input card-form__input-cvv" id="cardCVV">
+                    </div>
+                </div>
+                <!-- Sección de botón de confirmación de pago, que redirige a la página de factura para mostrar el resumen de la compra y la confirmación del pago -->
+                <a href="factura.html" title="Confirmar pago" class="card-form__submit-btn">Confirmar</a>
+            </form>
+        </div>
+    </main>
+
+    <!-- Sección de pie de página, se repite en todas las páginas para mantener la consistencia de navegación -->
+    <footer class="footer">
+        <div class="footer__container">
+            <!-- Sección de información de la marca, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <a href="index.html" title="Thera" class="footer__logo">
+                    <picture>
+                        <source srcset="images/logo-blanco.webp" type="image/webp">
+                        <source srcset="images/logo-blanco.png" type="image/png">
+                        <img src="images/logo-blanco.png" alt="Logo Thera" loading="lazy" title="Logo Thera">
+                    </picture>
+                </a>
+                <p class="footer__text">Llevando la tradición del yogurt griego a una experiencia helada inolvidable.
+                    Calidad artesanal en cada bocado.</p>
+                <!-- Sección de redes sociales, se repite en todas las páginas para mantener la consistencia de navegación -->
+                <div class="footer__social">
+                    <a href="https://www.pinterest.com" title="Pinterest" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/pinterest.svg" class="footer__social--img" alt="Pinterest" title="Pinterest"
+                            loading="lazy">
+                    </a>
+                    <a href="https://facebook.com" title="Facebook" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/facebook.svg" class="footer__social--img" alt="Facebook" title="Facebook"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.instagram.com" title="Instagram" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/instagram.svg" class="footer__social--img" alt="Instagram" title="Instagram"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.twitter.com" title="Twitter" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/twitter.svg" class="footer__social--img" alt="Twitter" title="Twitter"
+                            loading="lazy">
+                    </a>
+                    <a href="https://www.tiktok.com" title="TikTok" class="footer__social-link" target="_blank"
+                        rel="noreferrer">
+                        <img src="images/tiktok.svg" class="footer__social--img" alt="TikTok" title="TikTok"
+                            loading="lazy">
+                    </a>
+                </div>
+            </div>
+            <!-- Sección de enlaces de ayuda, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">AYUDA</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="preguntas.html" title="Preguntas Frecuentes"
+                            class="footer__link">PREGUNTAS FRECUENTES</a></li>
+                    <li class="footer__item"><a href="contacto.html" title="Contacto"
+                            class="footer__link">CONTÁCTANOS</a></li>
+                    <li class="footer__item"><a href="registrate.html" title="Registro"
+                            class="footer__link">REGÍSTRATE</a></li>
+                </ul>
+            </div>
+            <!-- Sección de enlaces de políticas, se repite en todas las páginas para mantener la consistencia de navegación -->
+            <div class="footer__section">
+                <span class="footer__title">POLÍTICAS</span>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="politicas.html#terminos" title="Términos y Condiciones"
+                            class="footer__link">TÉRMINOS Y CONDICIONES</a></li>
+                    <li class="footer__item"><a href="politicas.html#cookies" title="Política de Cookies"
+                            class="footer__link">POLÍTICA DE COOKIES</a></li>
+                    <li class="footer__item"><a href="politicas.html#privacidad" title="Política de Privacidad"
+                            class="footer__link">POLÍTICA DE PRIVACIDAD</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- Sección de derechos reservados, se repite en todas las páginas para mantener la consistencia de navegación -->
+        <div class="footer__bottom">
+            <p class="footer__copy">&copy; 2026 Thera. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

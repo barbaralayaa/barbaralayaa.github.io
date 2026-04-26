@@ -64,7 +64,7 @@ Estructura general:
                 <picture>
                     <source srcset="images/logo-blanco.webp" type="image/webp">
                     <source srcset="images/logo-blanco.png" type="image/png">
-                    <img src="images/logo-blanco.png" alt="Logo Thera" title="Logo Thera" loading="lazy"
+                    <img src="images/logo-blanco.webp" alt="Logo Thera" title="Logo Thera" loading="lazy"
                         aria-label="Logo Thera">
                 </picture>
             </a>
@@ -97,9 +97,7 @@ Estructura general:
                 <!-- Sección de encabezado de la factura, se muestra el logo de la marca y el número de factura. Esta sección es importante para identificar la factura y asociarla con la marca. -->
                 <header class="invoice__header">
                     <picture>
-                        <source srcset="images/logo-negro.webp" type="image/webp">
-                       <source srcset="images/logo-negro.png" type="image/png">
-                        <img src="images/logo-negro.png" alt="Logo Thera" class="invoice__logo" loading="lazy">
+                        <img src="images/logo.svg" alt="Logo Thera" class="invoice__logo" loading="lazy">
                     </picture>
                     <h1 class="invoice__number">Factura #001</h1>
                 </header>
@@ -138,7 +136,7 @@ Estructura general:
                 <footer class="invoice__cta">
                     <p class="invoice__cta-text">¿Quieres descargar esta factura? Puedes hacerlo en cualquier momento.
                     </p>
-                    <div class="container__buttons"><a href="ruta/al/archivo.pdf" title="Descargar factura" target="_blank" rel="noreferrer" download="Nombre_Archivo.pdf"
+                    <div class="container__buttons"><a href="recibo.pdf" title="Descargar factura" target="_blank" rel="noreferrer" download="Nombre_Archivo.pdf"
                         class="button">Descargar</a></div>
                 </footer>
             </article>

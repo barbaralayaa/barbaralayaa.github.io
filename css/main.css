@@ -28,14 +28,14 @@
 @font-face {
     font-family: 'Playfair Display';
     font-display: swap;
-    src: url('../font/PlayfairDisplay-VariableFont_wght.ttf') format('truetype');
+    src: url('../font/PlayfairDisplay-VariableFont_wght.woff') format('truetype');
     font-style: normal;
 }
 
 @font-face {
     font-family: 'Josefin Sans';
     font-display: swap;
-    src: url('../font/JosefinSans-Regular.ttf') format('truetype');
+    src: url('../font/JosefinSans-Regular.woff') format('truetype');
     font-weight: 400;
     font-style: normal;
 }
@@ -43,7 +43,7 @@
 @font-face {
     font-family: 'Josefin Sans Light';
     font-display: swap;
-    src: url('../font/JosefinSans-Light.ttf') format('truetype');
+    src: url('../font/JosefinSans-Light.woff') format('truetype');
     font-weight: 300;
     font-style: normal;
 }
@@ -53,21 +53,19 @@
     /* Paleta de colores */
     --lila-color: #aeb8fe;         /* Usado en enlaces y acentos */
     --blanco-color: #ffffff;       /* Usado en fondos y texto claro */
-    --negro-color: #000000;        /* Usado en texto oscuro */
     --lavanda-color: #CFCBE6;       /* Usado en fondos y acentos */
     --blancocalido-color: #F7F5F2;     /* Usado en enlaces y bordes */
     --textoprincipal-color: #1A1A1A;   /* Usado en texto principal */
     --textosecundario-color: #6B6B6B;  /* Usado en texto secundario */
-    --ctaprincipal-color: #1A1A1A;      /* Fondo del Header */
     --verdeneon-color: #A5F057;         /* Usado en badges y advert */
     --lilaclaro-color: #DFC8EF;       /* Usado en fondos y acentos */
     --modaro-color: #a6abf5;        /* Usado en fondos y acentos */
     --lilamuyclaro-color: #f5f0f7;  /* Usado en fondos y acentos */
 
     /* Tipografía Responsiva (Clamp) */
-    --font-size-h1: clamp(2.25rem, 6vw + 1rem, 4.5rem);
-    --font-size-h2: clamp(1.75rem, 4vw + 1rem, 3rem);
-    --font-size-h3: clamp(1.4rem, 3vw + 0.5rem, 2rem);
+    --font-size-h1: clamp(2rem, 3vw + 1rem, 4.5rem);
+    --font-size-h2: clamp(1.75rem, 2vw + 1rem, 3rem);
+    --font-size-h3: clamp(1.4rem, 1.5vw + 0.5rem, 2rem);
     --font-size-body-big: clamp(1.3rem, 1vw + 1rem, 1.55rem);
     --font-size-body: clamp(1.125rem, 0.8vw + 0.75rem, 1.3125rem);
     --font-size-small: clamp(0.9rem, 0.4vw + 0.6rem, 1.05rem);
@@ -98,7 +96,7 @@
     align-items: center;
     padding: 0 7.5rem; 
     height: 4.375rem;   
-    background-color: var(--ctaprincipal-color);
+    background-color: var(--textoprincipal-color);
 }
 
 .header__nav--list {
@@ -166,7 +164,7 @@
 
 .cart-badge {
     background-color: var(--verdeneon-color);
-    color: var(--negro-color);
+    color: var(--textoprincipal-color);
     font-size: var(--font-size-body-small);
     width: 1.5625rem;  
     height: 1.5625rem; 
@@ -189,8 +187,8 @@
     width: 100%;
     background-color: var(--verdeneon-color);
     overflow: hidden; /* FIX: Evita desborde por animación */
-    border-top: 0.0625rem solid var(--negro-color);    
-    border-bottom: 0.0625rem solid var(--negro-color); 
+    border-top: 0.0625rem solid var(--textoprincipal-color);    
+    border-bottom: 0.0625rem solid var(--textoprincipal-color); 
     padding: 0.75rem 0; 
     display: flex;
     align-items: center;
@@ -298,7 +296,7 @@
         top: 4.375rem; 
         left: -100%; 
         flex-direction: column;
-        background-color: var(--ctaprincipal-color);
+        background-color: var(--textoprincipal-color);
         width: 100%;
         height: calc(100vh - 70px);
         transition: left 0.4s ease;
@@ -353,9 +351,9 @@
  * Estructura:
  * - .hero (grid container)
  * - .hero__dual-block (flex wrapper)
- * - .hero__dual-block__container
- * - .hero__dual-block__content
- * - .hero__dual-block__image-wrapper
+ * - .hero__dual-block-container
+ * - .hero__dual-block-content
+ * - .hero__dual-block-image-wrapper
  * - .container__buttons
  */
 
@@ -452,8 +450,8 @@ display: flex;
     display: inline-block;
     padding: 0.75rem 1.875rem;
     background-color: var(--blancocalido-color);
-    border: var(--ctaprincipal-color) solid 0.0938rem; 
-    color: var(--ctaprincipal-color);
+    border: var(--textoprincipal-color) solid 0.0938rem; 
+    color: var(--textoprincipal-color);
     font-family: 'Josefin Sans', sans-serif;
     border-radius: 3.125rem;
     text-decoration: none;
@@ -464,7 +462,7 @@ display: flex;
 }
 
 .button:hover {
-    background-color: var(--ctaprincipal-color);
+    background-color: var(--textoprincipal-color);
     border: var(--blancocalido-color) solid 0.0938rem;
     color: var(--blancocalido-color);
     transform: translateY(-2px); /* FIX: Feedback visual de elevación */
@@ -484,15 +482,15 @@ display: flex;
         padding: 3.125rem 2.5rem;
     }
 
-    .hero__dual-block__container {
+    .hero__dual-block-container {
         gap: 2.5rem;
     }
 
-    .hero__dual-block__title {
+    .hero__dual-block-title {
         font-size: clamp(1.75rem, 4vw + 1rem, 3rem);
     }
 
-    .hero__dual-block__description {
+    .hero__dual-block-description {
         font-size: var(--font-size-body-small);
     }
 }
@@ -509,22 +507,22 @@ display: flex;
         padding: 2.5rem 1.875rem;
     }
 
-    .hero__dual-block__container {
+    .hero__dual-block-container {
         flex-direction: column-reverse; /* FIX: Imagen arriba del texto en tablet */
         gap: 1.875rem;
         max-width: 100%;
     }
 
-    .hero__dual-block__content {
+    .hero__dual-block-content {
         align-items: center;
         text-align: center;
     }
 
-    .hero__dual-block__title {
+    .hero__dual-block-title {
         font-size: clamp(1.4rem, 3vw + 0.5rem, 2rem);
     }
 
-    .hero__dual-block__image-wrapper {
+    .hero__dual-block-image-wrapper {
         width: 100%;
         max-width: 18.75rem; /* FIX: Limita el tamaño de la imagen en tablet */
     }
@@ -546,32 +544,32 @@ display: flex;
         padding: 1.875rem 1.25rem;
     }
 
-    .hero__dual-block__container {
+    .hero__dual-block-container {
         flex-direction: column-reverse;
         gap: 1.5625rem;
         max-width: 100%;
     }
 
-    .hero__dual-block__content {
+    .hero__dual-block-content {
         align-items: center;
         text-align: center;
     }
 
-    .hero__dual-block__title {
+    .hero__dual-block-title {
         font-size: clamp(1.3rem, 2vw + 0.8rem, 1.8rem);
     }
 
-    .hero__dual-block__description {
+    .hero__dual-block-description {
         font-size: var(--font-size-body-small);
         margin: 0 0 1.25rem 0;
     }
 
-    .hero__dual-block__tag {
+    .hero__dual-block-tag {
         font-size: 0.7rem;
         padding: 0.3125rem 0.75rem;
     }
 
-    .hero__dual-block__image-wrapper {
+    .hero__dual-block-image-wrapper {
         width: 100%;
         max-width: 15.625rem; /* FIX: Limita el tamaño de la imagen en mobile */
     }
@@ -616,7 +614,7 @@ display: flex;
 }
 
 .about__title a {
-    color: var(--ctaprincipal-color);
+    color: var(--textoprincipal-color);
     text-decoration: none; 
     text-decoration: underline;
     text-decoration-color: var(--azulneon-color);
@@ -625,7 +623,7 @@ display: flex;
 }
 
 .about__tag {
-    color: var(--blanco-color);
+    color: var(--blancocalido-color);
     background-color: var(--modaro-color);
 }
 
@@ -726,7 +724,7 @@ display: flex;
 }
 
 .values__list-wrapper {
-    background-color: var(--negro-color);
+    background-color: var(--textoprincipal-color);
     border-radius: 2.1875rem;
     padding: 3.125rem;
 }
@@ -798,7 +796,7 @@ display: flex;
 }
 
 .product-card {
-    background: var(--blanco-color);
+    background: var(--blancocalido-color);
     border-radius: 2.5rem;
     padding: 2.5rem 1.25rem;
     border: 1px solid var(--textoprincipal-color);
@@ -965,7 +963,7 @@ display: flex;
 
 strong {
     font-weight: 900;
-    color: var(--ctaprincipal-color);
+    color: var(--textoprincipal-color);
 }
 
 /* ————————————————— Media Queries (Valores/Beneficios) ————————————————— */
@@ -1138,8 +1136,10 @@ strong {
  */
 
 .footer {
-    background-color: var(--negro-color);
+    font-size: var(--font-size-small);
+    background-color: var(--textoprincipal-color);
     padding: 3.75rem 5% 1.25rem;
+    font-family: 'Josefin Sans Light', sans-serif;
 }
 
 .footer__container {
@@ -1156,8 +1156,6 @@ strong {
 
 .footer__text {
     line-height: 1.6;
-    font-family: 'Josefin Sans Light', sans-serif;
-    font-size: var(--font-size-body-small);
     color: var(--textosecundario-color);
     max-width: 18.75rem;
 }
@@ -1175,8 +1173,6 @@ strong {
 .footer__list {
     list-style: none;
     padding: 0;
-    font-family: 'Josefin Sans Light', sans-serif;
-    font-size: var(--font-size-body-small);
 }
 
 .footer__item {
@@ -1217,8 +1213,6 @@ strong {
 }
 
 .footer__copy {
-    font-size: var(--font-size-small);
-    font-family: 'Josefin Sans Light', sans-serif;
     color: var(--textosecundario-color);
 }
 
@@ -1237,7 +1231,7 @@ strong {
 
     .newsletter__input {
         background-color: var(--blancocalido-color);
-        border: 0.0625rem solid var(--negro-color);
+        border: 0.0625rem solid var(--textoprincipal-color);
         padding: 0.9375rem; 
         margin: 0.1875rem; 
     }
@@ -1789,11 +1783,6 @@ strong {
         gap: 2.5rem; 
     }
 
-    .product-detail__container {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
-    }
-
     .product-detail__main-img-wrapper {
         padding: 1.875rem;
     }
@@ -1813,18 +1802,24 @@ strong {
 
     .video-slider {
         padding: 1.875rem 0;
-        overflow-x: scroll;
+        overflow-x: visible;
+        flex-direction: column;
+        align-items: center;
     }
 
     .slider-container {
+        flex-direction: column;
         gap: 1.25rem;
         padding: 0 0.625rem;
-        justify-content: flex-start;
+        justify-content: center;
+        width: 100%;
     }
 
     .video-card {
-        min-width: 12.5rem;
-        height: 18.75rem;
+        min-width: 100%;
+        width: 100%;
+        max-width: 18.75rem;
+        height: 25rem;
     }
 
     .video-card.active {
@@ -2251,9 +2246,11 @@ strong {
     }
 
     .form__card {
-        grid-template-columns: 1fr;
-        max-width: 100%;
-        border-radius: 1.875rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2.5rem;
     }
 
     .form__visual--singup,
@@ -2265,9 +2262,10 @@ strong {
         padding: 1.25rem;
     }
 
-    .form__map iframe {
-        width: 100%;
-        height: 12.50rem;
+    .from__map {
+        width: 90%;
+        margin: 0 auto;
+        gap: 3.125rem;
     }
 
     .form__title {
@@ -2341,7 +2339,7 @@ strong {
 
 .questions__card,
 .conditions__card {
-    background-color: var(--blanco-color);
+    background-color: var(--blancocalido-color);
     border-radius: 2.5rem;
     border: 0.0625rem solid var(--textoprincipal-color);
     padding: 3.125rem;
@@ -2526,7 +2524,7 @@ strong {
 .credit-card__number {
         font-size: var(--font-size-body);
         font-family: 'Josefin Sans Light', serif;
-        color: var(--blanco-color);
+        color: var(--blancocalido-color);
         padding: 1.25rem 0;
 }
 
@@ -2540,7 +2538,7 @@ strong {
 
 .credit-card__info-box {
         font-size: var(--font-size-body);
-        color: var(--blanco-color);
+        color: var(--blancocalido-color);
         font-family: 'Josefin Sans Light', serif;
         line-height: 1.2;
 }
@@ -2556,7 +2554,7 @@ strong {
 
 .credit-card__cvv-display {
         height: 3.125rem;
-        background: var(--blanco-color);
+        background: var(--blancocalido-color);
         color: var(--texto-secundario-color);
         margin: 0.3125rem 0 0 0;
         padding: 1.25rem;
@@ -2628,8 +2626,8 @@ strong {
         cursor: pointer;
         padding: 0.75rem 1.875rem;
         background-color: var(--blancocalido-color);
-        border: var(--ctaprincipal-color) solid 0.0938rem;
-        color: var(--ctaprincipal-color);
+        border: var(--textoprincipal-color) solid 0.0938rem;
+        color: var(--textoprincipal-color);
         font-family: 'Josefin Sans', sans-serif;
         border-radius: 3.125rem;
         text-align: center;
@@ -2639,7 +2637,7 @@ strong {
 }
 
 .card-form__submit-btn:hover {
-        background-color: var(--ctaprincipal-color);
+        background-color: var(--textoprincipal-color);
         color: var(--blancocalido-color);
         transform: translateY(-0.125rem);
 }
@@ -2759,14 +2757,14 @@ strong {
 /* Descripción: Logo y número de orden centrado. */
 
 .invoice__header {
-    margin: 0 0 1.25rem 0;
-    justify-items: center;
+    margin: 1.25rem 0;
+    text-align: center;
 }
 
 .invoice__logo {
     width: 9.375rem;
     display: block;
-    margin: 0 0 0.625rem 0;
+    margin: 0 auto;
 }
 
 .invoice__number {
